@@ -1,0 +1,9 @@
+{
+  "dataset": "FakeAVCeleb",
+  "AUC_poi (%)": 0.0,
+  "BA_poi (%)": 0.0,
+  "AUC_dataset (%)": 0.0,
+  "BA_dataset (%)": 0.0,
+  "num_subjects": 0,
+  "num_test_videos": 0
+}
