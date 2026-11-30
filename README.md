@@ -1,4 +1,4 @@
-# DeepFake Detection in VideoConference — Trends and Application for Computer Vision Exam
+# DeepFake Detection in VideoConference
 
 **Area:** T1, Multimedia Forensics (deepfake detection, AI-generated media identification)  
 **Starting point assigned:** Affatato, Mandelli, Cannas, Bestagini, Tubaro, *CUPID*, arXiv 2026 (submitted to IEEE)
