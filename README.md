@@ -24,10 +24,6 @@ Starting from **CUPID** as baseline, this project addresses four key limitations
 
 ## 2. Proposed Multimodal Deepfake Detection Architecture
 
-![Proposed Multimodal Deepfake Detection Framework](assets/architecture.png)
-
-> *(Upload your architecture diagram to `assets/architecture.png` in the repository root. Below is also a native GitHub Mermaid diagram mirroring the exact pipeline.)*
-
 ```mermaid
 flowchart TD
     RTC["Received RTC Stream (WebRTC: H.264 / VP8 + Opus)"] --> VID["VIDEO"]
