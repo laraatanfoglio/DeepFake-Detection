@@ -1,0 +1,7 @@
+Dataset,Model,Setup,AUC (%),Balanced Accuracy (%),Accuracy (%)
+DeepSpeak_v2,Audio Only (WavLM + LoRA),POI-level,70.57,84.13,84.13
+DeepSpeak_v2,Audio Only (WavLM + LoRA),Dataset-level,66.53,63.08,63.08
+DeepSpeak_v2,4-Branch Fixed Fusion (LoRA),POI-level,86.54,92.79,92.79
+DeepSpeak_v2,4-Branch Fixed Fusion (LoRA),Dataset-level,88.07,85.38,85.38
+DeepSpeak_v2,4-Branch Neural QAF Gate (LoRA),POI-level,89.42,94.71,94.71
+DeepSpeak_v2,4-Branch Neural QAF Gate (LoRA),Dataset-level,94.72,89.23,89.23

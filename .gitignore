@@ -1,1 +1,13 @@
 CUPID/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.mp4
+*.wav
+*.zip
+*.tar.gz
