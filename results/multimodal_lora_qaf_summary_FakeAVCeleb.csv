@@ -1,0 +1,7 @@
+Dataset,Model,Setup,AUC (%),Balanced Accuracy (%),Accuracy (%)
+FakeAVCeleb,Audio Only (WavLM + LoRA),POI-level,28.41,62.71,62.71
+FakeAVCeleb,Audio Only (WavLM + LoRA),Dataset-level,31.95,50.0,50.0
+FakeAVCeleb,4-Branch Fixed Fusion (LoRA),POI-level,26.73,56.73,56.73
+FakeAVCeleb,4-Branch Fixed Fusion (LoRA),Dataset-level,35.84,53.19,53.19
+FakeAVCeleb,4-Branch Neural QAF Gate (LoRA),POI-level,66.3,76.74,76.74
+FakeAVCeleb,4-Branch Neural QAF Gate (LoRA),Dataset-level,69.53,70.21,70.21
