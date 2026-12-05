@@ -1,0 +1,5 @@
+videos/
+.hf_token
+cache_motif/
+# the root .gitignore excludes CUPID/ (the upstream repo); on Windows that also matches cupid/ here
+!cupid/

@@ -1,0 +1,6 @@
+dataset,video_id,role,attack,error
+DeepSpeak,253-10150,reference,real,"RuntimeError: fermato dal controllo: memoria processo 0.0 GB, RAM libera 10.5 GB, 2 s, processo morto=True"
+DeepSpeak,261-12400,reference,real,"RuntimeError: fermato dal controllo: memoria processo 0.3 GB, RAM libera 10.5 GB, 1 s, processo morto=True"
+FakeAVCeleb,vox_id00358_00196,reference,real,"RuntimeError: fermato dal controllo: memoria processo 0.1 GB, RAM libera 10.6 GB, 3 s, processo morto=True"
+DeepSpeak,liveportrait-15936-15940-real,test,avatar,"RuntimeError: fermato dal controllo: memoria processo 0.0 GB, RAM libera 10.6 GB, 1 s, processo morto=True"
+FakeAVCeleb,FakeVideo-FakeAudio__Caucasian (European)__men__id00368__00078_id00548_DXbYU3qhN7U_faceswap_id01058_wavtolip,test,faceswap+lipsync+tts,"RuntimeError: fermato dal controllo: memoria processo 0.0 GB, RAM libera 10.5 GB, 2 s, processo morto=True"
