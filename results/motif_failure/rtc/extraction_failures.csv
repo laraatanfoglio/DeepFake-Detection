@@ -1,0 +1,2 @@
+dataset,video_id,role,attack,error
+DeepSpeak,394-7088,reference,real,"RuntimeError: fermato dal controllo: memoria processo 0.0 GB, RAM libera 29.6 GB, 3 s, processo morto=True"

@@ -1,0 +1,17 @@
+set,condition,label_video,frac_pred_fake,n
+deepspeak,clean,fake,1.0,39
+deepspeak,clean,real,0.0625,16
+deepspeak,rtc_meet,fake,1.0,39
+deepspeak,rtc_meet,real,0.875,16
+deepspeak,rtc_teams,fake,1.0,40
+deepspeak,rtc_teams,real,0.9333333333333333,15
+deepspeak,rtc_zoom,fake,1.0,37
+deepspeak,rtc_zoom,real,1.0,15
+fakeavceleb,clean,fake,0.71875,32
+fakeavceleb,clean,real,0.5,8
+fakeavceleb,rtc_meet,fake,0.7692307692307693,26
+fakeavceleb,rtc_meet,real,0.8571428571428571,7
+fakeavceleb,rtc_teams,fake,0.84375,32
+fakeavceleb,rtc_teams,real,0.5714285714285714,7
+fakeavceleb,rtc_zoom,fake,0.8125,32
+fakeavceleb,rtc_zoom,real,0.7142857142857143,7
