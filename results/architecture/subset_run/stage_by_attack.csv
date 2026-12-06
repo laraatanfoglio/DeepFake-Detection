@@ -1,0 +1,13 @@
+dataset,attack,antispoof,cupid,genuine,motif,sv
+DeepSpeak,avatar,2,63,4,27,4
+DeepSpeak,avatar+tts,7,20,1,1,4
+DeepSpeak,faceswap,1,6,0,0,30
+DeepSpeak,lipsync,0,16,2,4,3
+DeepSpeak,lipsync+tts,18,15,5,5,7
+DeepSpeak,real,2,8,83,1,2
+FakeAVCeleb,faceswap,0,2,0,7,35
+FakeAVCeleb,faceswap+lipsync+tts,3,0,0,0,42
+FakeAVCeleb,lipsync,0,0,3,2,25
+FakeAVCeleb,lipsync+tts,3,0,0,0,27
+FakeAVCeleb,real,0,1,11,3,0
+FakeAVCeleb,rvfa,5,0,0,1,9

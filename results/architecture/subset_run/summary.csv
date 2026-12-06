@@ -1,0 +1,3 @@
+dataset,stages,cascade,missed_fakes,false_alarms,BA,share_reaching_sv,share_reaching_antispoof,share_reaching_cupid,share_reaching_motif
+DeepSpeak,sv -> antispoof -> cupid -> motif,True,12/245,13/96,0.9078018707482993,1.0,0.8533724340175953,0.7653958944281525,0.3870967741935484
+FakeAVCeleb,sv -> antispoof -> cupid -> motif,True,3/164,4/15,0.8575203252032519,1.0,0.22905027932960895,0.16759776536312848,0.15083798882681565
