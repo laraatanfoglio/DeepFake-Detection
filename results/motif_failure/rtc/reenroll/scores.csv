@@ -1,0 +1,798 @@
+test,config,poi,clip_id,attack,y,z_motif
+clean,+ all platforms,227,c05,lipsync,1,-15.75264182207614
+clean,+ all platforms,227,c06,real,0,0.6092352489336135
+clean,+ all platforms,227,c17,avatar+tts,1,-8.932765867925063
+clean,+ all platforms,227,c27,real,0,0.5032638784254836
+clean,+ all platforms,227,c33,lipsync+tts,1,-16.519784166034885
+clean,+ all platforms,227,c36,faceswap,1,-156.48761497817253
+clean,+ all platforms,227,c46,avatar,1,-5.432774172852559
+clean,+ all platforms,231,c11,lipsync,1,-3.373410055010031
+clean,+ all platforms,231,c15,faceswap,1,-47.99171989548384
+clean,+ all platforms,231,c18,real,0,-0.6296218906497153
+clean,+ all platforms,231,c20,real,0,-0.25404430777593084
+clean,+ all platforms,231,c38,avatar,1,-5.743046563399687
+clean,+ all platforms,231,c39,lipsync+tts,1,-2.3618724598685654
+clean,+ all platforms,232,c01,avatar,1,-2.462365710402117
+clean,+ all platforms,232,c08,real,0,0.4032863226161545
+clean,+ all platforms,232,c24,lipsync,1,-5.265679564367419
+clean,+ all platforms,232,c35,faceswap,1,-53.1904757959981
+clean,+ all platforms,232,c41,real,0,0.7183909348654649
+clean,+ all platforms,232,c43,avatar+tts,1,-5.417062875932064
+clean,+ all platforms,232,c48,lipsync+tts,1,-3.7959961843980627
+clean,+ all platforms,284,c04,lipsync+tts,1,-4.808639280632583
+clean,+ all platforms,284,c09,avatar,1,-3.3648409818509464
+clean,+ all platforms,284,c13,faceswap,1,-19.901402083003067
+clean,+ all platforms,284,c14,avatar+tts,1,-8.303858002387624
+clean,+ all platforms,284,c25,real,0,-1.2749969281389602
+clean,+ all platforms,284,c44,lipsync,1,-1.7840939206118718
+clean,+ all platforms,284,c55,real,0,-0.8247365863324327
+clean,+ all platforms,293,c10,lipsync,1,-2.604305060212236
+clean,+ all platforms,293,c12,real,0,0.5680750603706497
+clean,+ all platforms,293,c23,avatar,1,-8.913688745277911
+clean,+ all platforms,293,c29,lipsync+tts,1,-4.7860928734206
+clean,+ all platforms,293,c34,faceswap,1,-47.23475080450905
+clean,+ all platforms,293,c47,real,0,-0.012682071331343414
+clean,+ all platforms,293,c53,avatar+tts,1,-15.025689209062627
+clean,+ all platforms,333,c02,lipsync+tts,1,-5.397186791142726
+clean,+ all platforms,333,c03,avatar+tts,1,-12.393613792204757
+clean,+ all platforms,333,c07,avatar,1,-6.078503997012387
+clean,+ all platforms,333,c42,real,0,-0.6283185790672214
+clean,+ all platforms,333,c49,faceswap,1,-23.02564210453876
+clean,+ all platforms,333,c51,lipsync,1,-4.586133466346205
+clean,+ all platforms,333,c56,real,0,-1.2506307439540774
+clean,+ all platforms,394,c19,real,0,-4.3166134752158
+clean,+ all platforms,394,c22,avatar+tts,1,-3.828878293837758
+clean,+ all platforms,394,c28,lipsync+tts,1,-3.75254074056948
+clean,+ all platforms,394,c30,real,0,-0.30888993359735095
+clean,+ all platforms,394,c32,lipsync,1,-3.36325573131211
+clean,+ all platforms,394,c37,faceswap,1,-20.151962241199755
+clean,+ all platforms,394,c40,avatar,1,-10.402619556079166
+clean,+ all platforms,441,c16,faceswap,1,-54.278260236098596
+clean,+ all platforms,441,c21,lipsync+tts,1,-13.447002987000095
+clean,+ all platforms,441,c26,real,0,0.44136775206906304
+clean,+ all platforms,441,c31,avatar,1,-5.392887666007164
+clean,+ all platforms,441,c45,real,0,0.42735221302884874
+clean,+ all platforms,441,c50,avatar+tts,1,-8.52471447119371
+clean,+ all platforms,441,c54,lipsync,1,-4.082600195320792
+clean,+ other platform,227,c05,lipsync,1,-5.819063340307985
+clean,+ other platform,227,c06,real,0,0.7351032683341249
+clean,+ other platform,227,c17,avatar+tts,1,-4.118466697353933
+clean,+ other platform,227,c27,real,0,0.5049890617202348
+clean,+ other platform,227,c33,lipsync+tts,1,-6.128206396909781
+clean,+ other platform,227,c36,faceswap,1,-49.27614409147206
+clean,+ other platform,227,c46,avatar,1,-1.9807708772023025
+clean,+ other platform,231,c11,lipsync,1,-1.5704988775320552
+clean,+ other platform,231,c15,faceswap,1,-19.885806646944737
+clean,+ other platform,231,c18,real,0,0.07070926535219883
+clean,+ other platform,231,c20,real,0,0.14746983189949206
+clean,+ other platform,231,c38,avatar,1,-3.4558223084887243
+clean,+ other platform,231,c39,lipsync+tts,1,-1.0751195868297057
+clean,+ other platform,232,c01,avatar,1,-2.5807056820111027
+clean,+ other platform,232,c08,real,0,1.011189240786418
+clean,+ other platform,232,c24,lipsync,1,-6.397300631360709
+clean,+ other platform,232,c35,faceswap,1,-59.884251222360604
+clean,+ other platform,232,c41,real,0,1.3990088181699016
+clean,+ other platform,232,c43,avatar+tts,1,-6.490727488051956
+clean,+ other platform,232,c48,lipsync+tts,1,-4.362091105747249
+clean,+ other platform,284,c04,lipsync+tts,1,-3.5301729852299593
+clean,+ other platform,284,c09,avatar,1,-1.9022327999889084
+clean,+ other platform,284,c13,faceswap,1,-12.199476862997054
+clean,+ other platform,284,c14,avatar+tts,1,-5.995149418654283
+clean,+ other platform,284,c25,real,0,-0.7156366457886748
+clean,+ other platform,284,c44,lipsync,1,-1.634311829688945
+clean,+ other platform,284,c55,real,0,-0.30439466769146145
+clean,+ other platform,293,c10,lipsync,1,-1.5784196889966156
+clean,+ other platform,293,c12,real,0,0.8679523822812311
+clean,+ other platform,293,c23,avatar,1,-3.1336151435871122
+clean,+ other platform,293,c29,lipsync+tts,1,-2.5439306692763894
+clean,+ other platform,293,c34,faceswap,1,-19.186385872347124
+clean,+ other platform,293,c47,real,0,0.5251639454717657
+clean,+ other platform,293,c53,avatar+tts,1,-7.315338043813462
+clean,+ other platform,333,c02,lipsync+tts,1,-3.095715070112758
+clean,+ other platform,333,c03,avatar+tts,1,-5.548242534776603
+clean,+ other platform,333,c07,avatar,1,-2.7406298360096066
+clean,+ other platform,333,c42,real,0,-0.11199376748086198
+clean,+ other platform,333,c49,faceswap,1,-5.38934898611498
+clean,+ other platform,333,c51,lipsync,1,-2.2987390098803355
+clean,+ other platform,333,c56,real,0,-1.1500528814443634
+clean,+ other platform,394,c19,real,0,-1.8069260184630231
+clean,+ other platform,394,c22,avatar+tts,1,-3.341544913032915
+clean,+ other platform,394,c28,lipsync+tts,1,-1.7205526507525322
+clean,+ other platform,394,c30,real,0,0.23459266171670048
+clean,+ other platform,394,c32,lipsync,1,-1.626850263377942
+clean,+ other platform,394,c37,faceswap,1,-10.798352384363316
+clean,+ other platform,394,c40,avatar,1,-6.3064769654110435
+clean,+ other platform,441,c16,faceswap,1,-21.89049233747295
+clean,+ other platform,441,c21,lipsync+tts,1,-6.158156899324011
+clean,+ other platform,441,c26,real,0,0.41474334005329
+clean,+ other platform,441,c31,avatar,1,-4.278164497816254
+clean,+ other platform,441,c45,real,0,0.4175430196064763
+clean,+ other platform,441,c50,avatar+tts,1,-6.016269068222911
+clean,+ other platform,441,c54,lipsync,1,-1.708080377284577
+clean,clean refs,227,c05,lipsync,1,-23.155041185317362
+clean,clean refs,227,c06,real,0,0.7188311346445
+clean,clean refs,227,c17,avatar+tts,1,-15.448925729948236
+clean,clean refs,227,c27,real,0,0.6202402819275208
+clean,clean refs,227,c33,lipsync+tts,1,-24.969700787242104
+clean,clean refs,227,c36,faceswap,1,-232.44853927918993
+clean,clean refs,227,c46,avatar,1,-7.992429900854507
+clean,clean refs,231,c11,lipsync,1,-6.295074113101994
+clean,clean refs,231,c15,faceswap,1,-103.94188683521101
+clean,clean refs,231,c18,real,0,-0.06491157826903354
+clean,clean refs,231,c20,real,0,0.7109964998019257
+clean,clean refs,231,c38,avatar,1,-13.953899857755331
+clean,clean refs,231,c39,lipsync+tts,1,-3.956841588773743
+clean,clean refs,232,c01,avatar,1,-3.6776988092316936
+clean,clean refs,232,c08,real,0,1.183881341558052
+clean,clean refs,232,c24,lipsync,1,-7.65255783235689
+clean,clean refs,232,c35,faceswap,1,-98.2153780447478
+clean,clean refs,232,c41,real,0,1.5083898025838274
+clean,clean refs,232,c43,avatar+tts,1,-10.62789147021932
+clean,clean refs,232,c48,lipsync+tts,1,-6.825419199427779
+clean,clean refs,284,c04,lipsync+tts,1,-6.300974745809263
+clean,clean refs,284,c09,avatar,1,-3.006695729283038
+clean,clean refs,284,c13,faceswap,1,-22.36070869331839
+clean,clean refs,284,c14,avatar+tts,1,-10.09739426371221
+clean,clean refs,284,c25,real,0,-1.484067977978985
+clean,clean refs,284,c44,lipsync,1,-3.541853605327329
+clean,clean refs,284,c55,real,0,-0.850990537702419
+clean,clean refs,293,c10,lipsync,1,-4.095034417985833
+clean,clean refs,293,c12,real,0,1.1431505232204795
+clean,clean refs,293,c23,avatar,1,-10.142334494056948
+clean,clean refs,293,c29,lipsync+tts,1,-9.33536657697514
+clean,clean refs,293,c34,faceswap,1,-74.09437925484063
+clean,clean refs,293,c47,real,0,0.30435706153711517
+clean,clean refs,293,c53,avatar+tts,1,-26.442648899492497
+clean,clean refs,333,c02,lipsync+tts,1,-5.824441025260293
+clean,clean refs,333,c03,avatar+tts,1,-9.188633294315485
+clean,clean refs,333,c07,avatar,1,-4.647626511139222
+clean,clean refs,333,c42,real,0,-0.11118566631798754
+clean,clean refs,333,c49,faceswap,1,-19.253708020448563
+clean,clean refs,333,c51,lipsync,1,-4.658699577966666
+clean,clean refs,333,c56,real,0,-1.3375523413887176
+clean,clean refs,394,c19,real,0,-4.12391259032849
+clean,clean refs,394,c22,avatar+tts,1,-6.324228273263268
+clean,clean refs,394,c28,lipsync+tts,1,-6.702307545569708
+clean,clean refs,394,c30,real,0,-0.28344163537951667
+clean,clean refs,394,c32,lipsync,1,-5.730955191094571
+clean,clean refs,394,c37,faceswap,1,-35.13251415438208
+clean,clean refs,394,c40,avatar,1,-15.212109911120407
+clean,clean refs,441,c16,faceswap,1,-89.7607518321021
+clean,clean refs,441,c21,lipsync+tts,1,-26.095247950129963
+clean,clean refs,441,c26,real,0,0.4571770180521017
+clean,clean refs,441,c31,avatar,1,-13.630660276962464
+clean,clean refs,441,c45,real,0,0.4923981109207598
+clean,clean refs,441,c50,avatar+tts,1,-22.08928764488369
+clean,clean refs,441,c54,lipsync,1,-7.944084370874802
+rtc_meet,+ all platforms,227,c05,lipsync,1,-12.260912727352844
+rtc_meet,+ all platforms,227,c06,real,0,-0.7091379082597524
+rtc_meet,+ all platforms,227,c17,avatar+tts,1,-9.89949280697287
+rtc_meet,+ all platforms,227,c27,real,0,-0.15672301011788503
+rtc_meet,+ all platforms,227,c33,lipsync+tts,1,-11.316525776403735
+rtc_meet,+ all platforms,227,c36,faceswap,1,-239.75421634577305
+rtc_meet,+ all platforms,227,c46,avatar,1,-5.2677058191961255
+rtc_meet,+ all platforms,231,c11,lipsync,1,-3.4184223540701346
+rtc_meet,+ all platforms,231,c15,faceswap,1,-46.16057052404797
+rtc_meet,+ all platforms,231,c18,real,0,-2.2136080992720237
+rtc_meet,+ all platforms,231,c20,real,0,-1.011366577188064
+rtc_meet,+ all platforms,231,c38,avatar,1,-5.84119933665024
+rtc_meet,+ all platforms,231,c39,lipsync+tts,1,-2.709982351439507
+rtc_meet,+ all platforms,232,c08,real,0,-0.33611029045005597
+rtc_meet,+ all platforms,232,c24,lipsync,1,-3.372928926530209
+rtc_meet,+ all platforms,232,c35,faceswap,1,-40.96932915469803
+rtc_meet,+ all platforms,232,c41,real,0,-0.982486353384559
+rtc_meet,+ all platforms,232,c43,avatar+tts,1,-3.6096178867581346
+rtc_meet,+ all platforms,232,c48,lipsync+tts,1,-3.181417754254944
+rtc_meet,+ all platforms,284,c04,lipsync+tts,1,-3.2853397635040933
+rtc_meet,+ all platforms,284,c09,avatar,1,-4.618104767452459
+rtc_meet,+ all platforms,284,c13,faceswap,1,-25.32682014829433
+rtc_meet,+ all platforms,284,c14,avatar+tts,1,-12.073561232019884
+rtc_meet,+ all platforms,284,c25,real,0,-0.9686736307973636
+rtc_meet,+ all platforms,284,c44,lipsync,1,-2.0322919330266194
+rtc_meet,+ all platforms,284,c55,real,0,-0.8407134299085064
+rtc_meet,+ all platforms,293,c10,lipsync,1,-2.471098419496598
+rtc_meet,+ all platforms,293,c12,real,0,-0.7790934475015882
+rtc_meet,+ all platforms,293,c23,avatar,1,-7.002870262829429
+rtc_meet,+ all platforms,293,c29,lipsync+tts,1,-4.575313614486947
+rtc_meet,+ all platforms,293,c34,faceswap,1,-41.94389725457858
+rtc_meet,+ all platforms,293,c47,real,0,-0.18106336972958084
+rtc_meet,+ all platforms,293,c53,avatar+tts,1,-8.510868934648007
+rtc_meet,+ all platforms,333,c02,lipsync+tts,1,-3.8878173882953035
+rtc_meet,+ all platforms,333,c03,avatar+tts,1,-4.0347921305266325
+rtc_meet,+ all platforms,333,c07,avatar,1,-1.8697774575773343
+rtc_meet,+ all platforms,333,c42,real,0,-1.6073745221380038
+rtc_meet,+ all platforms,333,c49,faceswap,1,-21.04622537789245
+rtc_meet,+ all platforms,333,c51,lipsync,1,-2.6785375513144
+rtc_meet,+ all platforms,333,c56,real,0,-0.3767126899221417
+rtc_meet,+ all platforms,394,c19,real,0,-9.793944377412592
+rtc_meet,+ all platforms,394,c22,avatar+tts,1,-4.914004235374094
+rtc_meet,+ all platforms,394,c28,lipsync+tts,1,-3.084776846118962
+rtc_meet,+ all platforms,394,c30,real,0,-1.9850241818636891
+rtc_meet,+ all platforms,394,c32,lipsync,1,-3.0611073287404373
+rtc_meet,+ all platforms,394,c37,faceswap,1,-19.432744842857197
+rtc_meet,+ all platforms,394,c40,avatar,1,-9.73431777888939
+rtc_meet,+ all platforms,441,c16,faceswap,1,-86.23582862548986
+rtc_meet,+ all platforms,441,c21,lipsync+tts,1,-24.720075489664776
+rtc_meet,+ all platforms,441,c26,real,0,-1.4779064534889848
+rtc_meet,+ all platforms,441,c31,avatar,1,-7.662201678440213
+rtc_meet,+ all platforms,441,c45,real,0,-2.1029751768476403
+rtc_meet,+ all platforms,441,c50,avatar+tts,1,-10.88555287570873
+rtc_meet,+ all platforms,441,c54,lipsync,1,-8.083577122622458
+rtc_meet,+ other platform,227,c05,lipsync,1,-4.787674181113314
+rtc_meet,+ other platform,227,c06,real,0,-0.147918070504844
+rtc_meet,+ other platform,227,c17,avatar+tts,1,-4.3984520483578375
+rtc_meet,+ other platform,227,c27,real,0,-0.144260061671427
+rtc_meet,+ other platform,227,c33,lipsync+tts,1,-4.457044854620048
+rtc_meet,+ other platform,227,c36,faceswap,1,-76.01714440949317
+rtc_meet,+ other platform,227,c46,avatar,1,-2.5082969921726113
+rtc_meet,+ other platform,231,c11,lipsync,1,-1.607783155273269
+rtc_meet,+ other platform,231,c15,faceswap,1,-17.95204121971747
+rtc_meet,+ other platform,231,c18,real,0,-2.191748154331317
+rtc_meet,+ other platform,231,c20,real,0,-0.5353349235228375
+rtc_meet,+ other platform,231,c38,avatar,1,-3.352532254166654
+rtc_meet,+ other platform,231,c39,lipsync+tts,1,-1.2865470220518938
+rtc_meet,+ other platform,232,c08,real,0,-0.11613327108771143
+rtc_meet,+ other platform,232,c24,lipsync,1,-3.8904590263855168
+rtc_meet,+ other platform,232,c35,faceswap,1,-46.88807752670123
+rtc_meet,+ other platform,232,c41,real,0,-0.6645547866440895
+rtc_meet,+ other platform,232,c43,avatar+tts,1,-4.0546033493679
+rtc_meet,+ other platform,232,c48,lipsync+tts,1,-3.718545378101543
+rtc_meet,+ other platform,284,c04,lipsync+tts,1,-2.4771958031957877
+rtc_meet,+ other platform,284,c09,avatar,1,-2.1171230512778956
+rtc_meet,+ other platform,284,c13,faceswap,1,-13.763510865763747
+rtc_meet,+ other platform,284,c14,avatar+tts,1,-8.275731528677579
+rtc_meet,+ other platform,284,c25,real,0,-0.5760219148808755
+rtc_meet,+ other platform,284,c44,lipsync,1,-1.763573388682427
+rtc_meet,+ other platform,284,c55,real,0,-0.7682483216174698
+rtc_meet,+ other platform,293,c10,lipsync,1,-1.5089641214892122
+rtc_meet,+ other platform,293,c12,real,0,-0.557868130450812
+rtc_meet,+ other platform,293,c23,avatar,1,-2.6524416885240814
+rtc_meet,+ other platform,293,c29,lipsync+tts,1,-2.0653512846611752
+rtc_meet,+ other platform,293,c34,faceswap,1,-15.942055047852387
+rtc_meet,+ other platform,293,c47,real,0,0.33453361249907376
+rtc_meet,+ other platform,293,c53,avatar+tts,1,-3.7333560093396625
+rtc_meet,+ other platform,333,c02,lipsync+tts,1,-2.0943686980582674
+rtc_meet,+ other platform,333,c03,avatar+tts,1,-1.652628388613694
+rtc_meet,+ other platform,333,c07,avatar,1,-1.2688996670230415
+rtc_meet,+ other platform,333,c42,real,0,-1.2570549031611684
+rtc_meet,+ other platform,333,c49,faceswap,1,-3.6056016083901294
+rtc_meet,+ other platform,333,c51,lipsync,1,-1.4408803443617904
+rtc_meet,+ other platform,333,c56,real,0,0.11852157812668107
+rtc_meet,+ other platform,394,c19,real,0,-5.652067585572441
+rtc_meet,+ other platform,394,c22,avatar+tts,1,-3.709554359825879
+rtc_meet,+ other platform,394,c28,lipsync+tts,1,-2.0569913919384257
+rtc_meet,+ other platform,394,c30,real,0,-0.40634294260124815
+rtc_meet,+ other platform,394,c32,lipsync,1,-1.6390261966499118
+rtc_meet,+ other platform,394,c37,faceswap,1,-10.18212050270387
+rtc_meet,+ other platform,394,c40,avatar,1,-5.667909067869745
+rtc_meet,+ other platform,441,c16,faceswap,1,-26.43982618177168
+rtc_meet,+ other platform,441,c21,lipsync+tts,1,-8.134196465146259
+rtc_meet,+ other platform,441,c26,real,0,-0.4160510420688197
+rtc_meet,+ other platform,441,c31,avatar,1,-3.456759513593455
+rtc_meet,+ other platform,441,c45,real,0,-0.6078832695608819
+rtc_meet,+ other platform,441,c50,avatar+tts,1,-5.144193741143817
+rtc_meet,+ other platform,441,c54,lipsync,1,-2.943734766664683
+rtc_meet,+ same platform,227,c05,lipsync,1,-5.6288095853743805
+rtc_meet,+ same platform,227,c06,real,0,0.04575163237519195
+rtc_meet,+ same platform,227,c17,avatar+tts,1,-5.123642942762746
+rtc_meet,+ same platform,227,c27,real,0,-0.2078110866394694
+rtc_meet,+ same platform,227,c33,lipsync+tts,1,-5.218945350596526
+rtc_meet,+ same platform,227,c36,faceswap,1,-79.83384214256614
+rtc_meet,+ same platform,227,c46,avatar,1,-2.2193909494319968
+rtc_meet,+ same platform,231,c11,lipsync,1,-2.0705977005698264
+rtc_meet,+ same platform,231,c15,faceswap,1,-20.408042250181808
+rtc_meet,+ same platform,231,c18,real,0,-2.2865798204036776
+rtc_meet,+ same platform,231,c20,real,0,-0.4643477315416526
+rtc_meet,+ same platform,231,c38,avatar,1,-3.649391019823898
+rtc_meet,+ same platform,231,c39,lipsync+tts,1,-1.486580444531445
+rtc_meet,+ same platform,232,c08,real,0,-0.15303785285328958
+rtc_meet,+ same platform,232,c24,lipsync,1,-4.723362037990026
+rtc_meet,+ same platform,232,c35,faceswap,1,-47.11111330241735
+rtc_meet,+ same platform,232,c41,real,0,-1.0866880236356935
+rtc_meet,+ same platform,232,c43,avatar+tts,1,-4.79197204006359
+rtc_meet,+ same platform,232,c48,lipsync+tts,1,-4.388096235375731
+rtc_meet,+ same platform,284,c04,lipsync+tts,1,-3.221089289941487
+rtc_meet,+ same platform,284,c09,avatar,1,-2.7921481661186167
+rtc_meet,+ same platform,284,c13,faceswap,1,-18.670953319715334
+rtc_meet,+ same platform,284,c14,avatar+tts,1,-10.540030361833562
+rtc_meet,+ same platform,284,c25,real,0,-0.758978406694918
+rtc_meet,+ same platform,284,c44,lipsync,1,-2.3407712733415407
+rtc_meet,+ same platform,284,c55,real,0,-0.5537363738822955
+rtc_meet,+ same platform,293,c10,lipsync,1,-1.8764651298657593
+rtc_meet,+ same platform,293,c12,real,0,-0.30370811948619525
+rtc_meet,+ same platform,293,c23,avatar,1,-3.1798011758608333
+rtc_meet,+ same platform,293,c29,lipsync+tts,1,-2.5901141173957236
+rtc_meet,+ same platform,293,c34,faceswap,1,-20.041658841829946
+rtc_meet,+ same platform,293,c47,real,0,0.3829726018554557
+rtc_meet,+ same platform,293,c53,avatar+tts,1,-4.772916278136824
+rtc_meet,+ same platform,333,c02,lipsync+tts,1,-2.8715543823598173
+rtc_meet,+ same platform,333,c03,avatar+tts,1,-1.8712398759084077
+rtc_meet,+ same platform,333,c07,avatar,1,-0.8725154974160123
+rtc_meet,+ same platform,333,c42,real,0,-0.7127643948691289
+rtc_meet,+ same platform,333,c49,faceswap,1,-6.392063230230909
+rtc_meet,+ same platform,333,c51,lipsync,1,-1.8194302088731655
+rtc_meet,+ same platform,333,c56,real,0,0.06587596008131535
+rtc_meet,+ same platform,394,c19,real,0,-6.663459562314625
+rtc_meet,+ same platform,394,c22,avatar+tts,1,-4.113807226346221
+rtc_meet,+ same platform,394,c28,lipsync+tts,1,-2.4759821224421565
+rtc_meet,+ same platform,394,c30,real,0,-0.38115510554256077
+rtc_meet,+ same platform,394,c32,lipsync,1,-1.884216937103942
+rtc_meet,+ same platform,394,c37,faceswap,1,-11.669054714694418
+rtc_meet,+ same platform,394,c40,avatar,1,-6.773041622196475
+rtc_meet,+ same platform,441,c16,faceswap,1,-49.92679733703183
+rtc_meet,+ same platform,441,c21,lipsync+tts,1,-14.696046058074735
+rtc_meet,+ same platform,441,c26,real,0,-1.1263834209421637
+rtc_meet,+ same platform,441,c31,avatar,1,-9.678828331429202
+rtc_meet,+ same platform,441,c45,real,0,-1.847896740386601
+rtc_meet,+ same platform,441,c50,avatar+tts,1,-13.640810837187455
+rtc_meet,+ same platform,441,c54,lipsync,1,-6.001289616719802
+rtc_meet,clean refs,227,c05,lipsync,1,-26.176131673171604
+rtc_meet,clean refs,227,c06,real,0,-7.714047569804338
+rtc_meet,clean refs,227,c17,avatar+tts,1,-22.394653570094082
+rtc_meet,clean refs,227,c27,real,0,-7.634499987031139
+rtc_meet,clean refs,227,c33,lipsync+tts,1,-23.945920587362806
+rtc_meet,clean refs,227,c36,faceswap,1,-366.125155886669
+rtc_meet,clean refs,227,c46,avatar,1,-16.835095155514605
+rtc_meet,clean refs,231,c11,lipsync,1,-11.954158451593738
+rtc_meet,clean refs,231,c15,faceswap,1,-102.70827754344276
+rtc_meet,clean refs,231,c18,real,0,-10.940400458656981
+rtc_meet,clean refs,231,c20,real,0,-6.94987490412957
+rtc_meet,clean refs,231,c38,avatar,1,-19.73837869155909
+rtc_meet,clean refs,231,c39,lipsync+tts,1,-10.936235267776052
+rtc_meet,clean refs,232,c08,real,0,-1.2682996426692998
+rtc_meet,clean refs,232,c24,lipsync,1,-6.191159832476181
+rtc_meet,clean refs,232,c35,faceswap,1,-80.34329670549589
+rtc_meet,clean refs,232,c41,real,0,-2.220495757260783
+rtc_meet,clean refs,232,c43,avatar+tts,1,-8.256465291093711
+rtc_meet,clean refs,232,c48,lipsync+tts,1,-6.230692667075041
+rtc_meet,clean refs,284,c04,lipsync+tts,1,-6.600994969317934
+rtc_meet,clean refs,284,c09,avatar,1,-5.3486529967767105
+rtc_meet,clean refs,284,c13,faceswap,1,-28.03818431227805
+rtc_meet,clean refs,284,c14,avatar+tts,1,-17.60473360438538
+rtc_meet,clean refs,284,c25,real,0,-3.1652197831278244
+rtc_meet,clean refs,284,c44,lipsync,1,-7.429216698430124
+rtc_meet,clean refs,284,c55,real,0,-3.5871017960664036
+rtc_meet,clean refs,293,c10,lipsync,1,-10.714937036177353
+rtc_meet,clean refs,293,c12,real,0,-12.407305277837196
+rtc_meet,clean refs,293,c23,avatar,1,-10.428503835474984
+rtc_meet,clean refs,293,c29,lipsync+tts,1,-13.72233474571686
+rtc_meet,clean refs,293,c34,faceswap,1,-59.158075682874674
+rtc_meet,clean refs,293,c47,real,0,-6.049032255034728
+rtc_meet,clean refs,293,c53,avatar+tts,1,-16.691459089115952
+rtc_meet,clean refs,333,c02,lipsync+tts,1,-7.284590052308793
+rtc_meet,clean refs,333,c03,avatar+tts,1,-4.579391098810572
+rtc_meet,clean refs,333,c07,avatar,1,-4.09886359763607
+rtc_meet,clean refs,333,c42,real,0,-3.6136890660946697
+rtc_meet,clean refs,333,c49,faceswap,1,-19.266339775544704
+rtc_meet,clean refs,333,c51,lipsync,1,-5.627344678167485
+rtc_meet,clean refs,333,c56,real,0,-1.0512824404180388
+rtc_meet,clean refs,394,c19,real,0,-15.90480056900783
+rtc_meet,clean refs,394,c22,avatar+tts,1,-10.770243700507834
+rtc_meet,clean refs,394,c28,lipsync+tts,1,-8.905926104342331
+rtc_meet,clean refs,394,c30,real,0,-3.9414872625378936
+rtc_meet,clean refs,394,c32,lipsync,1,-9.66294702690245
+rtc_meet,clean refs,394,c37,faceswap,1,-36.59093968904533
+rtc_meet,clean refs,394,c40,avatar,1,-18.36049030225646
+rtc_meet,clean refs,441,c16,faceswap,1,-147.64032371620922
+rtc_meet,clean refs,441,c21,lipsync+tts,1,-58.73593738448628
+rtc_meet,clean refs,441,c26,real,0,-6.558683027080695
+rtc_meet,clean refs,441,c31,avatar,1,-21.14813157666915
+rtc_meet,clean refs,441,c45,real,0,-7.570253204692125
+rtc_meet,clean refs,441,c50,avatar+tts,1,-35.992284895739004
+rtc_meet,clean refs,441,c54,lipsync,1,-18.89965525963213
+rtc_teams,+ all platforms,227,c05,lipsync,1,-11.312593684846735
+rtc_teams,+ all platforms,227,c06,real,0,-0.11214428109034581
+rtc_teams,+ all platforms,227,c17,avatar+tts,1,-9.575568942504152
+rtc_teams,+ all platforms,227,c27,real,0,-0.07134096853292438
+rtc_teams,+ all platforms,227,c33,lipsync+tts,1,-11.57862757080148
+rtc_teams,+ all platforms,227,c36,faceswap,1,-234.7641193146152
+rtc_teams,+ all platforms,227,c46,avatar,1,-5.320114335198875
+rtc_teams,+ all platforms,231,c11,lipsync,1,-3.4215598287465943
+rtc_teams,+ all platforms,231,c15,faceswap,1,-51.17231605489411
+rtc_teams,+ all platforms,231,c18,real,0,-2.2822345211232187
+rtc_teams,+ all platforms,231,c20,real,0,-1.6203453236028542
+rtc_teams,+ all platforms,231,c38,avatar,1,-5.615626966676789
+rtc_teams,+ all platforms,231,c39,lipsync+tts,1,-2.590187343771538
+rtc_teams,+ all platforms,232,c01,avatar,1,-1.85836234073729
+rtc_teams,+ all platforms,232,c08,real,0,-0.4569315864180242
+rtc_teams,+ all platforms,232,c24,lipsync,1,-2.66237997711663
+rtc_teams,+ all platforms,232,c35,faceswap,1,-40.73566724071999
+rtc_teams,+ all platforms,232,c41,real,0,-1.1187284634578367
+rtc_teams,+ all platforms,232,c43,avatar+tts,1,-3.58879549359606
+rtc_teams,+ all platforms,232,c48,lipsync+tts,1,-3.709782173807975
+rtc_teams,+ all platforms,284,c04,lipsync+tts,1,-3.258248650446904
+rtc_teams,+ all platforms,284,c09,avatar,1,-5.385518703869295
+rtc_teams,+ all platforms,284,c13,faceswap,1,-27.138955426703298
+rtc_teams,+ all platforms,284,c14,avatar+tts,1,-12.250675105665755
+rtc_teams,+ all platforms,284,c25,real,0,-0.8346077197843201
+rtc_teams,+ all platforms,284,c44,lipsync,1,-2.231980749368393
+rtc_teams,+ all platforms,284,c55,real,0,-0.5532823508824991
+rtc_teams,+ all platforms,293,c10,lipsync,1,-3.0540901504334323
+rtc_teams,+ all platforms,293,c12,real,0,-0.836931480292292
+rtc_teams,+ all platforms,293,c23,avatar,1,-8.041562258373766
+rtc_teams,+ all platforms,293,c29,lipsync+tts,1,-5.1163312028324945
+rtc_teams,+ all platforms,293,c34,faceswap,1,-41.74579336528478
+rtc_teams,+ all platforms,293,c47,real,0,-0.764741506545128
+rtc_teams,+ all platforms,293,c53,avatar+tts,1,-8.60634276122745
+rtc_teams,+ all platforms,333,c02,lipsync+tts,1,-3.1917246586382584
+rtc_teams,+ all platforms,333,c03,avatar+tts,1,-4.253910732320493
+rtc_teams,+ all platforms,333,c07,avatar,1,-2.016560396395632
+rtc_teams,+ all platforms,333,c49,faceswap,1,-21.205970855913304
+rtc_teams,+ all platforms,333,c51,lipsync,1,-2.577441758526876
+rtc_teams,+ all platforms,333,c56,real,0,-1.1134184469153505
+rtc_teams,+ all platforms,394,c19,real,0,-9.88022552409649
+rtc_teams,+ all platforms,394,c22,avatar+tts,1,-4.90279573942212
+rtc_teams,+ all platforms,394,c28,lipsync+tts,1,-2.731472346943473
+rtc_teams,+ all platforms,394,c30,real,0,-2.101928086491807
+rtc_teams,+ all platforms,394,c32,lipsync,1,-2.8172604927909077
+rtc_teams,+ all platforms,394,c37,faceswap,1,-19.200361686603983
+rtc_teams,+ all platforms,394,c40,avatar,1,-9.267191774910806
+rtc_teams,+ all platforms,441,c16,faceswap,1,-56.42427048054594
+rtc_teams,+ all platforms,441,c21,lipsync+tts,1,-26.92576311456712
+rtc_teams,+ all platforms,441,c26,real,0,-2.673178441755999
+rtc_teams,+ all platforms,441,c31,avatar,1,-7.440522100673304
+rtc_teams,+ all platforms,441,c45,real,0,-3.726734885818194
+rtc_teams,+ all platforms,441,c50,avatar+tts,1,-11.03322822027408
+rtc_teams,+ all platforms,441,c54,lipsync,1,-6.3706366859147385
+rtc_teams,+ other platform,227,c05,lipsync,1,-4.6561415002749085
+rtc_teams,+ other platform,227,c06,real,0,0.2285386780901378
+rtc_teams,+ other platform,227,c17,avatar+tts,1,-4.490071607814613
+rtc_teams,+ other platform,227,c27,real,0,-0.2572014837046731
+rtc_teams,+ other platform,227,c33,lipsync+tts,1,-4.919411422671186
+rtc_teams,+ other platform,227,c36,faceswap,1,-70.50680202598991
+rtc_teams,+ other platform,227,c46,avatar,1,-2.307571444802577
+rtc_teams,+ other platform,231,c11,lipsync,1,-1.8235574174266242
+rtc_teams,+ other platform,231,c15,faceswap,1,-18.900361165798927
+rtc_teams,+ other platform,231,c18,real,0,-2.2972251984045013
+rtc_teams,+ other platform,231,c20,real,0,-0.9815595383533174
+rtc_teams,+ other platform,231,c38,avatar,1,-3.4790459633215907
+rtc_teams,+ other platform,231,c39,lipsync+tts,1,-0.9271621960934335
+rtc_teams,+ other platform,232,c01,avatar,1,-2.0522096218764014
+rtc_teams,+ other platform,232,c08,real,0,-0.254497901114331
+rtc_teams,+ other platform,232,c24,lipsync,1,-2.9502415253355796
+rtc_teams,+ other platform,232,c35,faceswap,1,-45.638424417397154
+rtc_teams,+ other platform,232,c41,real,0,-0.8795417161930901
+rtc_teams,+ other platform,232,c43,avatar+tts,1,-3.790086011759462
+rtc_teams,+ other platform,232,c48,lipsync+tts,1,-3.9595522630217523
+rtc_teams,+ other platform,284,c04,lipsync+tts,1,-2.237560818333699
+rtc_teams,+ other platform,284,c09,avatar,1,-2.928776956974836
+rtc_teams,+ other platform,284,c13,faceswap,1,-14.720608973772928
+rtc_teams,+ other platform,284,c14,avatar+tts,1,-8.046091122754975
+rtc_teams,+ other platform,284,c25,real,0,-0.4152370412917111
+rtc_teams,+ other platform,284,c44,lipsync,1,-1.5346313786143553
+rtc_teams,+ other platform,284,c55,real,0,-0.4552027167481801
+rtc_teams,+ other platform,293,c10,lipsync,1,-2.020459577374311
+rtc_teams,+ other platform,293,c12,real,0,-0.6667439613431039
+rtc_teams,+ other platform,293,c23,avatar,1,-2.8494904709775817
+rtc_teams,+ other platform,293,c29,lipsync+tts,1,-2.5710745262973433
+rtc_teams,+ other platform,293,c34,faceswap,1,-16.812891178189226
+rtc_teams,+ other platform,293,c47,real,0,-0.2130151966760425
+rtc_teams,+ other platform,293,c53,avatar+tts,1,-3.8458832500864384
+rtc_teams,+ other platform,333,c02,lipsync+tts,1,-1.9797202907377034
+rtc_teams,+ other platform,333,c03,avatar+tts,1,-1.6564545618468118
+rtc_teams,+ other platform,333,c07,avatar,1,-1.2376272445535514
+rtc_teams,+ other platform,333,c49,faceswap,1,-5.117405396939206
+rtc_teams,+ other platform,333,c51,lipsync,1,-1.5197284254340484
+rtc_teams,+ other platform,333,c56,real,0,-0.1892029261906479
+rtc_teams,+ other platform,394,c19,real,0,-5.7348480466626395
+rtc_teams,+ other platform,394,c22,avatar+tts,1,-3.721820626284134
+rtc_teams,+ other platform,394,c28,lipsync+tts,1,-1.9780347807899186
+rtc_teams,+ other platform,394,c30,real,0,-0.4708831681957594
+rtc_teams,+ other platform,394,c32,lipsync,1,-1.5893329783717771
+rtc_teams,+ other platform,394,c37,faceswap,1,-10.360881386809567
+rtc_teams,+ other platform,394,c40,avatar,1,-5.495640676099366
+rtc_teams,+ other platform,441,c16,faceswap,1,-27.828896215488584
+rtc_teams,+ other platform,441,c21,lipsync+tts,1,-13.863019968230985
+rtc_teams,+ other platform,441,c26,real,0,-2.2437134161582244
+rtc_teams,+ other platform,441,c31,avatar,1,-6.913750079842297
+rtc_teams,+ other platform,441,c45,real,0,-3.5592106298638573
+rtc_teams,+ other platform,441,c50,avatar+tts,1,-8.187088675953945
+rtc_teams,+ other platform,441,c54,lipsync,1,-3.622640762272451
+rtc_teams,+ same platform,227,c05,lipsync,1,-4.901228371240304
+rtc_teams,+ same platform,227,c06,real,0,0.27458621699544894
+rtc_teams,+ same platform,227,c17,avatar+tts,1,-4.8033218612050295
+rtc_teams,+ same platform,227,c27,real,0,0.1646379507092986
+rtc_teams,+ same platform,227,c33,lipsync+tts,1,-4.987449869340525
+rtc_teams,+ same platform,227,c36,faceswap,1,-81.42096436003862
+rtc_teams,+ same platform,227,c46,avatar,1,-2.323247424663032
+rtc_teams,+ same platform,231,c11,lipsync,1,-1.9508555301340784
+rtc_teams,+ same platform,231,c15,faceswap,1,-24.63006542451387
+rtc_teams,+ same platform,231,c18,real,0,-1.8090792830837643
+rtc_teams,+ same platform,231,c20,real,0,-0.998896620194761
+rtc_teams,+ same platform,231,c38,avatar,1,-3.3668814178944046
+rtc_teams,+ same platform,231,c39,lipsync+tts,1,-1.1761094488643205
+rtc_teams,+ same platform,232,c01,avatar,1,-2.420577263509144
+rtc_teams,+ same platform,232,c08,real,0,-0.10741121321456931
+rtc_teams,+ same platform,232,c24,lipsync,1,-3.542838014672431
+rtc_teams,+ same platform,232,c35,faceswap,1,-46.26137475091574
+rtc_teams,+ same platform,232,c41,real,0,-0.5360539139344864
+rtc_teams,+ same platform,232,c43,avatar+tts,1,-4.481214766215594
+rtc_teams,+ same platform,232,c48,lipsync+tts,1,-5.220177664058498
+rtc_teams,+ same platform,284,c04,lipsync+tts,1,-3.432411667960212
+rtc_teams,+ same platform,284,c09,avatar,1,-4.187591351412822
+rtc_teams,+ same platform,284,c13,faceswap,1,-19.024047745496855
+rtc_teams,+ same platform,284,c14,avatar+tts,1,-11.908712639159852
+rtc_teams,+ same platform,284,c25,real,0,-0.5821753207661009
+rtc_teams,+ same platform,284,c44,lipsync,1,-2.437534649313308
+rtc_teams,+ same platform,284,c55,real,0,-0.21961695683364418
+rtc_teams,+ same platform,293,c10,lipsync,1,-1.9678375370830414
+rtc_teams,+ same platform,293,c12,real,0,-0.40226944180624574
+rtc_teams,+ same platform,293,c23,avatar,1,-2.8493986813072176
+rtc_teams,+ same platform,293,c29,lipsync+tts,1,-2.7032629472957366
+rtc_teams,+ same platform,293,c34,faceswap,1,-18.40076236931141
+rtc_teams,+ same platform,293,c47,real,0,-0.18064275419634934
+rtc_teams,+ same platform,293,c53,avatar+tts,1,-4.396659309520547
+rtc_teams,+ same platform,333,c02,lipsync+tts,1,-3.7675555322142955
+rtc_teams,+ same platform,333,c03,avatar+tts,1,-2.7123632829164657
+rtc_teams,+ same platform,333,c07,avatar,1,-2.8362442487779416
+rtc_teams,+ same platform,333,c51,lipsync,1,-2.875013037102182
+rtc_teams,+ same platform,394,c19,real,0,-6.855903073347884
+rtc_teams,+ same platform,394,c22,avatar+tts,1,-4.183461661031096
+rtc_teams,+ same platform,394,c28,lipsync+tts,1,-2.0383214082841947
+rtc_teams,+ same platform,394,c30,real,0,-0.5391588122887356
+rtc_teams,+ same platform,394,c32,lipsync,1,-1.74272837934444
+rtc_teams,+ same platform,394,c37,faceswap,1,-12.04962742157852
+rtc_teams,+ same platform,394,c40,avatar,1,-6.431868368950445
+rtc_teams,+ same platform,441,c16,faceswap,1,-17.844225781273355
+rtc_teams,+ same platform,441,c21,lipsync+tts,1,-8.713738993910837
+rtc_teams,+ same platform,441,c26,real,0,-0.9841337992107037
+rtc_teams,+ same platform,441,c31,avatar,1,-4.142035410096569
+rtc_teams,+ same platform,441,c45,real,0,-1.6542187208221395
+rtc_teams,+ same platform,441,c50,avatar+tts,1,-4.841359641195661
+rtc_teams,+ same platform,441,c54,lipsync,1,-1.9834650642232738
+rtc_teams,clean refs,227,c05,lipsync,1,-24.941300250704053
+rtc_teams,clean refs,227,c06,real,0,-6.4677605277052965
+rtc_teams,clean refs,227,c17,avatar+tts,1,-21.667770691113148
+rtc_teams,clean refs,227,c27,real,0,-7.992600977194832
+rtc_teams,clean refs,227,c33,lipsync+tts,1,-24.652948754197904
+rtc_teams,clean refs,227,c36,faceswap,1,-354.9056744542385
+rtc_teams,clean refs,227,c46,avatar,1,-16.51990468077685
+rtc_teams,clean refs,231,c11,lipsync,1,-13.202953317496357
+rtc_teams,clean refs,231,c15,faceswap,1,-113.20574269727689
+rtc_teams,clean refs,231,c18,real,0,-10.230418781700969
+rtc_teams,clean refs,231,c20,real,0,-8.62767761089518
+rtc_teams,clean refs,231,c38,avatar,1,-21.25229076237847
+rtc_teams,clean refs,231,c39,lipsync+tts,1,-11.834119877352942
+rtc_teams,clean refs,232,c01,avatar,1,-4.249338663951509
+rtc_teams,clean refs,232,c08,real,0,-2.16219549433219
+rtc_teams,clean refs,232,c24,lipsync,1,-5.038343448136953
+rtc_teams,clean refs,232,c35,faceswap,1,-78.58715419323043
+rtc_teams,clean refs,232,c41,real,0,-1.8945684440480777
+rtc_teams,clean refs,232,c43,avatar+tts,1,-7.8934895649213725
+rtc_teams,clean refs,232,c48,lipsync+tts,1,-7.365867093326264
+rtc_teams,clean refs,284,c04,lipsync+tts,1,-7.112430614807748
+rtc_teams,clean refs,284,c09,avatar,1,-6.554051634120815
+rtc_teams,clean refs,284,c13,faceswap,1,-29.534332442652822
+rtc_teams,clean refs,284,c14,avatar+tts,1,-18.30727796664667
+rtc_teams,clean refs,284,c25,real,0,-2.899582173647703
+rtc_teams,clean refs,284,c44,lipsync,1,-7.381642361287374
+rtc_teams,clean refs,284,c55,real,0,-3.508871960582372
+rtc_teams,clean refs,293,c10,lipsync,1,-10.861310598252274
+rtc_teams,clean refs,293,c12,real,0,-13.682484239837315
+rtc_teams,clean refs,293,c23,avatar,1,-11.887852652974136
+rtc_teams,clean refs,293,c29,lipsync+tts,1,-15.148871165194393
+rtc_teams,clean refs,293,c34,faceswap,1,-57.05454648336502
+rtc_teams,clean refs,293,c47,real,0,-7.085790975310841
+rtc_teams,clean refs,293,c53,avatar+tts,1,-16.384546741045746
+rtc_teams,clean refs,333,c02,lipsync+tts,1,-6.907111240125479
+rtc_teams,clean refs,333,c03,avatar+tts,1,-4.313617682755021
+rtc_teams,clean refs,333,c07,avatar,1,-4.702865593959155
+rtc_teams,clean refs,333,c49,faceswap,1,-18.90260620526359
+rtc_teams,clean refs,333,c51,lipsync,1,-5.664242775369413
+rtc_teams,clean refs,333,c56,real,0,-1.3533820819094136
+rtc_teams,clean refs,394,c19,real,0,-16.101432790646676
+rtc_teams,clean refs,394,c22,avatar+tts,1,-10.242993667963045
+rtc_teams,clean refs,394,c28,lipsync+tts,1,-8.092701343810921
+rtc_teams,clean refs,394,c30,real,0,-3.873850098626792
+rtc_teams,clean refs,394,c32,lipsync,1,-9.068451548575721
+rtc_teams,clean refs,394,c37,faceswap,1,-36.304059810497506
+rtc_teams,clean refs,394,c40,avatar,1,-16.22545698048193
+rtc_teams,clean refs,441,c16,faceswap,1,-104.9568772756623
+rtc_teams,clean refs,441,c21,lipsync+tts,1,-60.202012611939374
+rtc_teams,clean refs,441,c26,real,0,-14.826501989168936
+rtc_teams,clean refs,441,c31,avatar,1,-20.317775174174358
+rtc_teams,clean refs,441,c45,real,0,-17.333668673380323
+rtc_teams,clean refs,441,c50,avatar+tts,1,-33.97955949866065
+rtc_teams,clean refs,441,c54,lipsync,1,-16.99426569507049
+rtc_zoom,+ all platforms,227,c05,lipsync,1,-11.347854061300756
+rtc_zoom,+ all platforms,227,c06,real,0,-0.1720324446541387
+rtc_zoom,+ all platforms,227,c17,avatar+tts,1,-9.281072645293403
+rtc_zoom,+ all platforms,227,c27,real,0,-0.2903240362059382
+rtc_zoom,+ all platforms,227,c33,lipsync+tts,1,-12.854934746237086
+rtc_zoom,+ all platforms,227,c36,faceswap,1,-285.11144422863276
+rtc_zoom,+ all platforms,227,c46,avatar,1,-5.450332455267787
+rtc_zoom,+ all platforms,231,c11,lipsync,1,-3.701335183597812
+rtc_zoom,+ all platforms,231,c15,faceswap,1,-52.40134866766632
+rtc_zoom,+ all platforms,231,c18,real,0,-2.0087255461895692
+rtc_zoom,+ all platforms,231,c20,real,0,-0.6528095092346129
+rtc_zoom,+ all platforms,232,c01,avatar,1,-3.3070469634475677
+rtc_zoom,+ all platforms,232,c08,real,0,-2.5195030714142903
+rtc_zoom,+ all platforms,232,c24,lipsync,1,-3.8047487800068054
+rtc_zoom,+ all platforms,232,c35,faceswap,1,-34.49799107283678
+rtc_zoom,+ all platforms,232,c43,avatar+tts,1,-2.960633956599847
+rtc_zoom,+ all platforms,232,c48,lipsync+tts,1,-5.583750772279715
+rtc_zoom,+ all platforms,284,c04,lipsync+tts,1,-3.1341000616162145
+rtc_zoom,+ all platforms,284,c09,avatar,1,-4.805860264610878
+rtc_zoom,+ all platforms,284,c13,faceswap,1,-36.144368565340656
+rtc_zoom,+ all platforms,284,c14,avatar+tts,1,-9.185574531728575
+rtc_zoom,+ all platforms,284,c25,real,0,-1.239710950789567
+rtc_zoom,+ all platforms,284,c44,lipsync,1,-2.206649253905125
+rtc_zoom,+ all platforms,284,c55,real,0,-1.3421379154220758
+rtc_zoom,+ all platforms,293,c10,lipsync,1,-3.1173983083408543
+rtc_zoom,+ all platforms,293,c12,real,0,-1.1970997713871512
+rtc_zoom,+ all platforms,293,c23,avatar,1,-8.661056958861607
+rtc_zoom,+ all platforms,293,c29,lipsync+tts,1,-5.167378411883796
+rtc_zoom,+ all platforms,293,c34,faceswap,1,-42.2857677636964
+rtc_zoom,+ all platforms,293,c47,real,0,-0.5806316706154102
+rtc_zoom,+ all platforms,293,c53,avatar+tts,1,-9.656020943671887
+rtc_zoom,+ all platforms,333,c02,lipsync+tts,1,-2.546210038228303
+rtc_zoom,+ all platforms,333,c03,avatar+tts,1,-3.4246263336037135
+rtc_zoom,+ all platforms,333,c07,avatar,1,-2.2877493160123756
+rtc_zoom,+ all platforms,333,c42,real,0,-2.5938085685783756
+rtc_zoom,+ all platforms,333,c49,faceswap,1,-20.55041559102089
+rtc_zoom,+ all platforms,333,c51,lipsync,1,-3.4175382099178746
+rtc_zoom,+ all platforms,333,c56,real,0,-0.7425336083266325
+rtc_zoom,+ all platforms,394,c19,real,0,-8.572554123286997
+rtc_zoom,+ all platforms,394,c22,avatar+tts,1,-4.043871697914107
+rtc_zoom,+ all platforms,394,c28,lipsync+tts,1,-2.9176960428015164
+rtc_zoom,+ all platforms,394,c30,real,0,-3.456922271740659
+rtc_zoom,+ all platforms,394,c32,lipsync,1,-2.5406273893427977
+rtc_zoom,+ all platforms,394,c37,faceswap,1,-19.0514731522495
+rtc_zoom,+ all platforms,441,c16,faceswap,1,-64.23350997598305
+rtc_zoom,+ all platforms,441,c21,lipsync+tts,1,-24.22633497778341
+rtc_zoom,+ all platforms,441,c26,real,0,-3.66404502538293
+rtc_zoom,+ all platforms,441,c31,avatar,1,-8.940043322088824
+rtc_zoom,+ all platforms,441,c45,real,0,-5.160215096308289
+rtc_zoom,+ all platforms,441,c50,avatar+tts,1,-12.359902562074547
+rtc_zoom,+ all platforms,441,c54,lipsync,1,-6.902542325718206
+rtc_zoom,+ other platform,227,c05,lipsync,1,-5.658986907138639
+rtc_zoom,+ other platform,227,c06,real,0,-0.6908284041265517
+rtc_zoom,+ other platform,227,c17,avatar+tts,1,-5.47424653100654
+rtc_zoom,+ other platform,227,c27,real,0,-0.6127950910920876
+rtc_zoom,+ other platform,227,c33,lipsync+tts,1,-6.423446758551677
+rtc_zoom,+ other platform,227,c36,faceswap,1,-98.76008377383171
+rtc_zoom,+ other platform,227,c46,avatar,1,-2.9507550150027297
+rtc_zoom,+ other platform,231,c11,lipsync,1,-2.2617323649045398
+rtc_zoom,+ other platform,231,c15,faceswap,1,-24.725951811788242
+rtc_zoom,+ other platform,231,c18,real,0,-2.568668719202665
+rtc_zoom,+ other platform,231,c20,real,0,-0.7800841835791554
+rtc_zoom,+ other platform,232,c01,avatar,1,-4.990510244937015
+rtc_zoom,+ other platform,232,c08,real,0,-2.6223110820164792
+rtc_zoom,+ other platform,232,c24,lipsync,1,-7.1156418070707845
+rtc_zoom,+ other platform,232,c35,faceswap,1,-39.158053221737816
+rtc_zoom,+ other platform,232,c43,avatar+tts,1,-4.5384010803120525
+rtc_zoom,+ other platform,232,c48,lipsync+tts,1,-9.177309185353238
+rtc_zoom,+ other platform,284,c04,lipsync+tts,1,-4.554829120473486
+rtc_zoom,+ other platform,284,c09,avatar,1,-5.07407012679109
+rtc_zoom,+ other platform,284,c13,faceswap,1,-25.46709008644805
+rtc_zoom,+ other platform,284,c14,avatar+tts,1,-11.072882505630211
+rtc_zoom,+ other platform,284,c25,real,0,-2.484789390790368
+rtc_zoom,+ other platform,284,c44,lipsync,1,-3.735603442826036
+rtc_zoom,+ other platform,284,c55,real,0,-3.1516017818891173
+rtc_zoom,+ other platform,293,c10,lipsync,1,-3.032991821691322
+rtc_zoom,+ other platform,293,c12,real,0,-2.1096701742161867
+rtc_zoom,+ other platform,293,c23,avatar,1,-3.43700831187002
+rtc_zoom,+ other platform,293,c29,lipsync+tts,1,-3.9476025485019273
+rtc_zoom,+ other platform,293,c34,faceswap,1,-19.83701952013795
+rtc_zoom,+ other platform,293,c47,real,0,-0.6297687580122651
+rtc_zoom,+ other platform,293,c53,avatar+tts,1,-6.047326252848778
+rtc_zoom,+ other platform,333,c02,lipsync+tts,1,-2.5382324891252885
+rtc_zoom,+ other platform,333,c03,avatar+tts,1,-1.4654951495662951
+rtc_zoom,+ other platform,333,c07,avatar,1,-1.6951299174054404
+rtc_zoom,+ other platform,333,c42,real,0,-2.295058334461276
+rtc_zoom,+ other platform,333,c49,faceswap,1,-6.6916686527349905
+rtc_zoom,+ other platform,333,c51,lipsync,1,-2.6450959805827083
+rtc_zoom,+ other platform,333,c56,real,0,-0.2749808587915128
+rtc_zoom,+ other platform,394,c19,real,0,-7.165234576830424
+rtc_zoom,+ other platform,394,c22,avatar+tts,1,-3.4426116655736996
+rtc_zoom,+ other platform,394,c28,lipsync+tts,1,-2.825363059637558
+rtc_zoom,+ other platform,394,c30,real,0,-1.7301596705637126
+rtc_zoom,+ other platform,394,c32,lipsync,1,-1.7531137812579167
+rtc_zoom,+ other platform,394,c37,faceswap,1,-12.26238611791371
+rtc_zoom,+ other platform,441,c16,faceswap,1,-31.31554329209336
+rtc_zoom,+ other platform,441,c21,lipsync+tts,1,-11.70562988480625
+rtc_zoom,+ other platform,441,c26,real,0,-3.483233731664658
+rtc_zoom,+ other platform,441,c31,avatar,1,-7.941556059734474
+rtc_zoom,+ other platform,441,c45,real,0,-6.381910108556237
+rtc_zoom,+ other platform,441,c50,avatar+tts,1,-10.623202609154733
+rtc_zoom,+ other platform,441,c54,lipsync,1,-4.090827208859966
+rtc_zoom,+ same platform,227,c05,lipsync,1,-3.7474933331949227
+rtc_zoom,+ same platform,227,c06,real,0,0.32850347251980105
+rtc_zoom,+ same platform,227,c17,avatar+tts,1,-3.6949791325711
+rtc_zoom,+ same platform,227,c27,real,0,0.24432457475626299
+rtc_zoom,+ same platform,227,c33,lipsync+tts,1,-4.528241421010819
+rtc_zoom,+ same platform,227,c36,faceswap,1,-79.77181757030525
+rtc_zoom,+ same platform,227,c46,avatar,1,-2.2654228270106165
+rtc_zoom,+ same platform,231,c11,lipsync,1,-1.3085558295626054
+rtc_zoom,+ same platform,231,c15,faceswap,1,-15.595093820240951
+rtc_zoom,+ same platform,231,c18,real,0,-1.8631557128341099
+rtc_zoom,+ same platform,231,c20,real,0,-0.13909744328072443
+rtc_zoom,+ same platform,232,c01,avatar,1,-2.0040807155320453
+rtc_zoom,+ same platform,232,c24,lipsync,1,-2.146086934929335
+rtc_zoom,+ same platform,232,c43,avatar+tts,1,-1.312650198991037
+rtc_zoom,+ same platform,232,c48,lipsync+tts,1,-3.4491598152143412
+rtc_zoom,+ same platform,284,c04,lipsync+tts,1,-1.4306448299917012
+rtc_zoom,+ same platform,284,c09,avatar,1,-2.1534206896622266
+rtc_zoom,+ same platform,284,c13,faceswap,1,-13.699953081578457
+rtc_zoom,+ same platform,284,c14,avatar+tts,1,-4.011866474530214
+rtc_zoom,+ same platform,284,c25,real,0,-0.35086602164322667
+rtc_zoom,+ same platform,284,c44,lipsync,1,-0.9692004109959416
+rtc_zoom,+ same platform,284,c55,real,0,-0.6821021949197164
+rtc_zoom,+ same platform,293,c10,lipsync,1,-1.4089577955831176
+rtc_zoom,+ same platform,293,c12,real,0,-0.5600125720060526
+rtc_zoom,+ same platform,293,c23,avatar,1,-2.5708480029390377
+rtc_zoom,+ same platform,293,c29,lipsync+tts,1,-2.14152954023371
+rtc_zoom,+ same platform,293,c34,faceswap,1,-13.897399225165941
+rtc_zoom,+ same platform,293,c47,real,0,0.08287829606307326
+rtc_zoom,+ same platform,293,c53,avatar+tts,1,-3.055272292531584
+rtc_zoom,+ same platform,333,c02,lipsync+tts,1,-1.2066380959661736
+rtc_zoom,+ same platform,333,c03,avatar+tts,1,-1.156679113013058
+rtc_zoom,+ same platform,333,c07,avatar,1,-0.8284161929814919
+rtc_zoom,+ same platform,333,c42,real,0,-1.3526673774802096
+rtc_zoom,+ same platform,333,c49,faceswap,1,-3.7036646248203
+rtc_zoom,+ same platform,333,c51,lipsync,1,-1.438116308761532
+rtc_zoom,+ same platform,333,c56,real,0,0.02308458574089982
+rtc_zoom,+ same platform,394,c19,real,0,-3.5102881316541716
+rtc_zoom,+ same platform,394,c22,avatar+tts,1,-2.558677037020578
+rtc_zoom,+ same platform,394,c28,lipsync+tts,1,-1.6155562305781999
+rtc_zoom,+ same platform,394,c30,real,0,-1.4143083741178453
+rtc_zoom,+ same platform,394,c32,lipsync,1,-0.9043767843320918
+rtc_zoom,+ same platform,394,c37,faceswap,1,-8.329349981288107
+rtc_zoom,+ same platform,441,c16,faceswap,1,-21.385591227909316
+rtc_zoom,+ same platform,441,c21,lipsync+tts,1,-8.50494872665588
+rtc_zoom,+ same platform,441,c26,real,0,-1.4110087007248455
+rtc_zoom,+ same platform,441,c31,avatar,1,-3.5848876700231482
+rtc_zoom,+ same platform,441,c45,real,0,-2.184083225775126
+rtc_zoom,+ same platform,441,c50,avatar+tts,1,-5.259236769673278
+rtc_zoom,+ same platform,441,c54,lipsync,1,-2.513459831681965
+rtc_zoom,clean refs,227,c05,lipsync,1,-27.076841684519326
+rtc_zoom,clean refs,227,c06,real,0,-9.634208212390487
+rtc_zoom,clean refs,227,c17,avatar+tts,1,-23.95982897569115
+rtc_zoom,clean refs,227,c27,real,0,-9.625257241015522
+rtc_zoom,clean refs,227,c33,lipsync+tts,1,-29.39537162098914
+rtc_zoom,clean refs,227,c36,faceswap,1,-452.4023756655898
+rtc_zoom,clean refs,227,c46,avatar,1,-16.060266698619934
+rtc_zoom,clean refs,231,c11,lipsync,1,-15.38064575170815
+rtc_zoom,clean refs,231,c15,faceswap,1,-116.97435808509731
+rtc_zoom,clean refs,231,c18,real,0,-16.15482672702195
+rtc_zoom,clean refs,231,c20,real,0,-13.053402405427242
+rtc_zoom,clean refs,232,c01,avatar,1,-7.505397549734441
+rtc_zoom,clean refs,232,c08,real,0,-5.088126670194156
+rtc_zoom,clean refs,232,c24,lipsync,1,-8.893348578083053
+rtc_zoom,clean refs,232,c35,faceswap,1,-68.8090756162881
+rtc_zoom,clean refs,232,c43,avatar+tts,1,-7.132930359967177
+rtc_zoom,clean refs,232,c48,lipsync+tts,1,-10.410921470326326
+rtc_zoom,clean refs,284,c04,lipsync+tts,1,-8.124779489810237
+rtc_zoom,clean refs,284,c09,avatar,1,-8.045885518468967
+rtc_zoom,clean refs,284,c13,faceswap,1,-37.23353605536868
+rtc_zoom,clean refs,284,c14,avatar+tts,1,-17.595611153749605
+rtc_zoom,clean refs,284,c25,real,0,-6.431727191900903
+rtc_zoom,clean refs,284,c44,lipsync,1,-9.489862993774317
+rtc_zoom,clean refs,284,c55,real,0,-7.044037206930442
+rtc_zoom,clean refs,293,c10,lipsync,1,-15.26467357797243
+rtc_zoom,clean refs,293,c12,real,0,-17.157537255703897
+rtc_zoom,clean refs,293,c23,avatar,1,-12.354285892347278
+rtc_zoom,clean refs,293,c29,lipsync+tts,1,-24.82938842692154
+rtc_zoom,clean refs,293,c34,faceswap,1,-58.67401622515618
+rtc_zoom,clean refs,293,c47,real,0,-10.161368208853197
+rtc_zoom,clean refs,293,c53,avatar+tts,1,-24.400711049856124
+rtc_zoom,clean refs,333,c02,lipsync+tts,1,-6.695413121913715
+rtc_zoom,clean refs,333,c03,avatar+tts,1,-4.025097400531028
+rtc_zoom,clean refs,333,c07,avatar,1,-5.015867954121044
+rtc_zoom,clean refs,333,c42,real,0,-6.48028707028681
+rtc_zoom,clean refs,333,c49,faceswap,1,-19.015395649889438
+rtc_zoom,clean refs,333,c51,lipsync,1,-7.258000806760403
+rtc_zoom,clean refs,333,c56,real,0,-1.9109779670498022
+rtc_zoom,clean refs,394,c19,real,0,-16.676190846142795
+rtc_zoom,clean refs,394,c22,avatar+tts,1,-9.148034764927134
+rtc_zoom,clean refs,394,c28,lipsync+tts,1,-9.990686878965295
+rtc_zoom,clean refs,394,c30,real,0,-7.085631601379118
+rtc_zoom,clean refs,394,c32,lipsync,1,-9.140890484236735
+rtc_zoom,clean refs,394,c37,faceswap,1,-38.07514055402028
+rtc_zoom,clean refs,441,c16,faceswap,1,-123.17029059780779
+rtc_zoom,clean refs,441,c21,lipsync+tts,1,-60.075425303126885
+rtc_zoom,clean refs,441,c26,real,0,-17.7562232760216
+rtc_zoom,clean refs,441,c31,avatar,1,-26.752250532731452
+rtc_zoom,clean refs,441,c45,real,0,-17.254961498424638
+rtc_zoom,clean refs,441,c50,avatar+tts,1,-41.34319677313651
+rtc_zoom,clean refs,441,c54,lipsync,1,-20.34245261743944
