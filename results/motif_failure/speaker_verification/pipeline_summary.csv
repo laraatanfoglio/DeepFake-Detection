@@ -1,0 +1,21 @@
+subset,dataset,pipeline,missed_fakes,false_alarms,BA,swaps_caught
+original 520,DeepSpeak,CUPID -> MOTIF,13/245,9/96,0.9265943877551021,-
+original 520,DeepSpeak,CUPID -> MOTIF -> WavLM anti-spoofing,5/245,44/96,0.7606292517006803,-
+original 520,DeepSpeak,CUPID -> MOTIF -> SV cos<0.86,13/245,11/96,0.9161777210884354,-
+original 520,DeepSpeak,CUPID -> MOTIF -> SV z<-3,13/245,11/96,0.9161777210884354,-
+original 520,DeepSpeak,CUPID -> MOTIF -> SV z<-3 OR WavLM,5/245,46/96,0.7502125850340136,-
+original 520,FakeAVCeleb,CUPID -> MOTIF,49/164,4/15,0.7172764227642277,-
+original 520,FakeAVCeleb,CUPID -> MOTIF -> WavLM anti-spoofing,14/164,11/15,0.5906504065040651,-
+original 520,FakeAVCeleb,CUPID -> MOTIF -> SV cos<0.86,16/164,4/15,0.8178861788617886,-
+original 520,FakeAVCeleb,CUPID -> MOTIF -> SV z<-3,10/164,4/15,0.8361788617886179,-
+original 520,FakeAVCeleb,CUPID -> MOTIF -> SV z<-3 OR WavLM,3/164,11/15,0.6241869918699187,-
+520 + voice swaps,DeepSpeak,CUPID -> MOTIF,187/437,9/96,0.7391661899313502,18/192
+520 + voice swaps,DeepSpeak,CUPID -> MOTIF -> WavLM anti-spoofing,101/437,44/96,0.6552726926010679,96/192
+520 + voice swaps,DeepSpeak,CUPID -> MOTIF -> SV cos<0.86,40/437,11/96,0.8969417429443173,165/192
+520 + voice swaps,DeepSpeak,CUPID -> MOTIF -> SV z<-3,33/437,11/96,0.9049508962623951,172/192
+520 + voice swaps,DeepSpeak,CUPID -> MOTIF -> SV z<-3 OR WavLM,20/437,46/96,0.7375333714721587,177/192
+520 + voice swaps,FakeAVCeleb,CUPID -> MOTIF,71/194,4/15,0.6836769759450172,8/30
+520 + voice swaps,FakeAVCeleb,CUPID -> MOTIF -> WavLM anti-spoofing,24/194,11/15,0.5714776632302405,20/30
+520 + voice swaps,FakeAVCeleb,CUPID -> MOTIF -> SV cos<0.86,20/194,4/15,0.8151202749140893,26/30
+520 + voice swaps,FakeAVCeleb,CUPID -> MOTIF -> SV z<-3,12/194,4/15,0.8357388316151202,28/30
+520 + voice swaps,FakeAVCeleb,CUPID -> MOTIF -> SV z<-3 OR WavLM,3/194,11/15,0.6256013745704467,30/30

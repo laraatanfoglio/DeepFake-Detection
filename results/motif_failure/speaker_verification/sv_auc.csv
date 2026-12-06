@@ -1,0 +1,17 @@
+dataset,vs genuine,score,n_fake,AUC
+DeepSpeak,cloned voice (TTS/rtvc),sv_cos,83,0.6718122489959839
+DeepSpeak,cloned voice (TTS/rtvc),sv_z,83,0.7641817269076305
+DeepSpeak,"voice swap, random",sv_cos,96,0.9979383680555555
+DeepSpeak,"voice swap, random",sv_z,96,0.9983723958333333
+DeepSpeak,"voice swap, closest",sv_cos,96,0.9806857638888888
+DeepSpeak,"voice swap, closest",sv_z,96,0.9598524305555556
+DeepSpeak,"fake video, real audio",sv_cos,162,0.6254501028806585
+DeepSpeak,"fake video, real audio",sv_z,162,0.5994727366255144
+FakeAVCeleb,cloned voice (TTS/rtvc),sv_cos,90,0.9940740740740741
+FakeAVCeleb,cloned voice (TTS/rtvc),sv_z,90,0.9985185185185186
+FakeAVCeleb,"voice swap, random",sv_cos,15,1.0
+FakeAVCeleb,"voice swap, random",sv_z,15,1.0
+FakeAVCeleb,"voice swap, closest",sv_cos,15,0.9955555555555555
+FakeAVCeleb,"voice swap, closest",sv_z,15,0.9955555555555555
+FakeAVCeleb,"fake video, real audio",sv_cos,74,0.9810810810810812
+FakeAVCeleb,"fake video, real audio",sv_z,74,0.9738738738738739
