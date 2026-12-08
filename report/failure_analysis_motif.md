@@ -31,7 +31,7 @@ Everything else works well: face-swaps (AUC 0.999 on DeepSpeak), DeepSpeak avata
 
 ## Takeaways
 - MOTIF's real weaknesses are **low-resolution lip-sync** and **narrow references** (single style, single session). The second one also explains the collapse after video calls.
-- **Better references** (spontaneous speech, several sessions, ideally recorded through the call) fix most false alarms; CUPID does not.
+- **Better references** (spontaneous speech, several sessions, recorded through the call) fix most false alarms; CUPID does not. **Tested for calls:** with references passed through Meet, MOTIF's AUC on Meet-received clips goes back from 0.83 to 0.96, and its DeepSpeak false alarms drop from 15/16 to 1/16 (see `architecture_rtc.md`).
 - **Lip-sync needs a different cue:** neither motion nor face texture sees it; a local mouth-artefact detector would.
 
 **Limitations.** Small sample (27 identities, 1 genuine test video per FakeAVCeleb identity, CUPID on 4 identities), thresholds set on the test data, single-session DeepSpeak references (optimistic results).

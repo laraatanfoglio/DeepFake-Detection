@@ -1,0 +1,11 @@
+dataset,condition,stages,cascade,not_scored,missed_fakes,false_alarms,BA,share_reaching_sv,share_reaching_antispoof,share_reaching_cupid,share_reaching_motif
+DeepSpeak,clean,sv -> antispoof -> cupid -> motif,False,0,0/40,3/16,0.90625,1.0,1.0,1.0,1.0
+DeepSpeak,meet,sv -> antispoof -> cupid -> motif,False,0,0/40,16/16,0.5,1.0,1.0,1.0,1.0
+DeepSpeak,teams,sv -> antispoof -> cupid -> motif,False,0,0/40,16/16,0.5,1.0,1.0,1.0,1.0
+DeepSpeak,zoom,sv -> antispoof -> cupid -> motif,False,0,0/40,16/16,0.5,1.0,1.0,1.0,1.0
+DeepSpeak,meet_matched,sv -> antispoof -> cupid -> motif,False,0,1/40,4/16,0.8625,1.0,1.0,1.0,1.0
+FakeAVCeleb,clean,sv -> antispoof -> cupid -> motif,False,0,2/40,4/8,0.725,1.0,1.0,1.0,1.0
+FakeAVCeleb,meet,sv -> antispoof -> cupid -> motif,False,0,1/40,5/8,0.675,1.0,1.0,1.0,1.0
+FakeAVCeleb,teams,sv -> antispoof -> cupid -> motif,False,0,1/40,6/8,0.6125,1.0,1.0,1.0,1.0
+FakeAVCeleb,zoom,sv -> antispoof -> cupid -> motif,False,0,2/40,4/8,0.725,1.0,1.0,1.0,1.0
+FakeAVCeleb,meet_matched,sv -> antispoof -> cupid -> motif,False,0,2/40,4/8,0.725,1.0,1.0,1.0,1.0
