@@ -219,6 +219,8 @@ def main():
             continue
         with open(report, newline="", encoding="utf-8") as f:
             for c in csv.DictReader(f):
+                if not c["rec_start_s"]:      # clip lost in the split (separator missing)
+                    continue
                 a = t0 + float(c["rec_start_s"]) * 1000
                 b = t0 + float(c["rec_end_s"]) * 1000
                 clip_rows = [r for r in rows if a <= r["t_ms"] <= b]

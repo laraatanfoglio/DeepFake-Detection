@@ -204,7 +204,11 @@ def encode_segment(src, dst, width, height, fps, duration, has_audio, start=0.0)
     frames = max(1, round(duration * fps))
     exact = frames / fps
     vf = (f"scale={width}:{height}:force_original_aspect_ratio=decrease:flags=lanczos,"
-          f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,fps={fps},format=yuv420p")
+          f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,fps={fps}:start_time=0,format=yuv420p,"
+          # some webcam sources start the video a few tenths of a second after the audio: start_time=0 fills
+          # that gap with the first frame (as a player does), so the clip keeps every frame and stays in sync
+          # with its audio; tpad repeats the last frame if the video ends early (-t cuts the rest)
+          f"tpad=stop_mode=clone:stop_duration=1")
     cmd = ["ffmpeg", "-v", "error", "-y"]
     if start:
         cmd += ["-ss", f"{start:.3f}"]
@@ -459,19 +463,33 @@ def cmd_split(args):
         crop = f"{cw}:{ch}:{int(x0)}:{int(y0)}"
     print(f"tile crop: {crop or 'none'}  (w:h:x:y)")
 
-    clips = [(runs[i][1] + 1, runs[i + 1][0] - 1) for i in range(len(runs) - 1)]
-    if len(clips) != len(timeline):
-        durs = [f"{(e - s + 1) / fps_f:.2f}" for s, e in clips]
-        die(f"found {len(clips)} segments between separators, expected {len(timeline)}.\n"
-            f"durations found (s): {durs}\n"
-            "Check that the recording covers the whole playlist (from the warm-up "
-            "to the last separator) and that the sender's video was pinned full screen.")
+    if len(runs) == len(timeline) + 1:
+        clips = [(runs[i][1] + 1, runs[i + 1][0] - 1) for i in range(len(runs) - 1)]
+    else:
+        clips = align_to_timeline(runs, timeline, fps_f)
+        lost = [r["clip_id"] for c, r in zip(clips, timeline) if c is None]
+        if len(lost) > max(2, len(timeline) // 10):
+            durs = [f"{(runs[i + 1][0] - runs[i][1] - 1) / fps_f:.2f}" for i in range(len(runs) - 1)]
+            die(f"found {len(runs) - 1} segments between separators, expected {len(timeline)}; "
+                f"{len(lost)} clips could not be matched to the timeline.\n"
+                f"durations found (s): {durs}\n"
+                "Check that the recording covers the whole playlist (from the warm-up "
+                "to the last separator) and that the sender's video was pinned full screen.")
+        print(f"{len(runs)} separators instead of {len(timeline) + 1}: matched to the timeline; "
+              f"clips without both separators are skipped: {', '.join(lost) or 'none'}")
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     guard = args.guard
     report = []
-    for (s, e), r in zip(clips, timeline):
+    for c, r in zip(clips, timeline):
+        if c is None:   # a separator was not received (e.g. a freeze over it): the clip is not cut
+            report.append({"clip_id": r["clip_id"], "attack": r["attack"], "poi": r["poi"],
+                           "expected_s": round(float(r["duration"]), 3), "received_s": "", "diff_s": "",
+                           "ok": 0, "rec_start_s": "", "rec_end_s": "", "path": ""})
+            print(f"  {r['clip_id']}  expected {float(r['duration']):6.2f}s  LOST (separator missing)")
+            continue
+        s, e = c
         s2, e2 = s + guard, e - guard
         start, length = s2 / fps_f, (e2 - s2 + 1) / fps_f
         expected = float(r["duration"])
@@ -496,8 +514,36 @@ def cmd_split(args):
 
     write_csv(out / "split_report.csv", report, list(report[0].keys()))
     bad = sum(1 for r in report if not r["ok"])
-    print(f"{len(report) - bad}/{len(report)} clips within ±{args.tol}s; report in "
-          f"{out / 'split_report.csv'}")
+    n_lost = sum(1 for r in report if not r["path"])
+    print(f"{len(report) - bad}/{len(report)} clips within ±{args.tol}s"
+          f"{f', {n_lost} lost' if n_lost else ''}; report in {out / 'split_report.csv'}")
+
+
+def align_to_timeline(runs, timeline, fps_f, max_drift=4.0):
+    """Matches the separators found to those of the playlist when some are missing (a freeze over a
+    separator) or extra. Expected separator k starts where clip k-1 ends (k = 0: 2 s before clip 0);
+    the offset between recording and playlist is tracked along the call, so the drift added by
+    freezes does not accumulate. Returns, for each clip, (first frame, last frame) when both of its
+    separators were found, otherwise None."""
+    expected = [float(timeline[0]["start"]) - 2.0] + [float(r["end"]) for r in timeline]
+    offset = runs[0][0] / fps_f - expected[0]
+    match = {}                                   # expected separator -> (run, distance)
+    for run in runs:
+        t = run[0] / fps_f
+        k = min(range(len(expected)), key=lambda j: abs(expected[j] + offset - t))
+        d = t - offset - expected[k]
+        if abs(d) > max_drift:
+            continue                             # green inside a clip, not a separator
+        if k not in match or abs(d) < match[k][1]:
+            match[k] = (run, abs(d))
+        offset += d
+    clips = []
+    for k in range(len(timeline)):
+        if k in match and k + 1 in match:
+            clips.append((match[k][0][1] + 1, match[k + 1][0][0] - 1))
+        else:
+            clips.append(None)
+    return clips
 
 
 # --------------------------------------------------------------------------- CLI
