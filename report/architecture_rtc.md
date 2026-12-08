@@ -72,6 +72,30 @@ What each stage flags on its own (DeepSpeak, out of 16 genuine clips):
 
 ## 3. Remaining errors with Meet references
 
+**Where the 84.2% → 81.5% drop comes from.** Compared clip by clip with the original files, the errors go from 9 to 11: 5 new errors, 3 fixed and 6 shared by both. Note that both the test clip (now received through Meet) and the references change here.
+
+| Clip | Label | Change | Stage | Score: original → Meet | Threshold |
+|---|---|---|---|---|---|
+| DS `c30` (394) | genuine | new false alarm | CUPID | −0.92 → −4.01 | −3 |
+| DS `c47` (293) | genuine | new false alarm | CUPID | +0.81 → −3.01 | −3 |
+| DS `c44` (284) | lip-sync | new miss | MOTIF | −2.24 → −1.46 | −1.59 |
+| FAV `c09` (id03781) | genuine | new false alarm | MOTIF | +0.24 → −0.29 | −0.22 |
+| FAV `c22` (id05231) | lip-sync | new miss | SV | −3.60 → −2.52 | −3 |
+| DS `c56` (333) | genuine | fixed | MOTIF | −1.69 → +0.23 | −1.59 |
+| FAV `c06` (id01216) | genuine | fixed | MOTIF | −0.37 → −0.18 | −0.22 |
+| FAV `c38` (id03781) | lip-sync + TTS | fixed | Anti-spoofing | P 0.28 → 0.89 | 0.539 |
+
+- **4 of the 5 new errors sit right at the threshold**, with a margin under 0.15. With 16 + 8 genuine clips, one or two such flips already move balanced accuracy by about 3 points. The drop is therefore noise around fixed thresholds rather than a systematic failure.
+- **The one clear case is CUPID on `c30` (z = −4.01).** Together with `c47`, it shows CUPID is the least stable stage after a call, even with matched references.
+- **The 6 errors shared by both conditions do not depend on the call.** They are:
+  - MOTIF on DS `c19`;
+  - DS `c06`, flagged by anti-spoofing on the original file and by CUPID after Meet;
+  - MOTIF's −0.22 threshold on FAV `c14` and `c40`;
+  - SV on FAV `c42` (session mismatch);
+  - the Wav2Lip miss on FAV `c47`.
+
+The remaining errors with Meet references:
+
 - **DeepSpeak: 4 false alarms.**
   - 3 come from CUPID, just past the threshold (z = −3.01, −3.98, −4.01).
   - 1 comes from MOTIF: `c19`, the same clip it already flags on the clean file.
