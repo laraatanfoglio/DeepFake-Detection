@@ -34,21 +34,7 @@ The architecture **misses very few fakes**: 2% of 1,607, across every generator 
 - **The gap comes mostly from the thresholds, not from the detectors.** MOTIF's −0.22 threshold on FakeAVCeleb was the EER point of only 15 genuine subset videos. On the 35 held-out genuine videos it flags 16 by itself.
 - The **subset part of this run reproduces the subset run exactly**: same final decision on all 520 test videos. CUPID matches to within 0.09 in z and anti-spoofing to within 0.001. SV differs only on the 12 test videos of `id00358`, whose references are not the same in the two manifests (z shifts by 0.5–1.8, no decision changes).
 
-### 1.3 What anti-spoofing adds (3-stage vs 4-stage run)
-
-The earlier full-manifest run without anti-spoofing (`extension_subset_run`: SV → CUPID → MOTIF, same 2,499 test videos and references) isolates the effect of the new stage:
-
-| | 3 stages: missed / false alarms / BA | 4 stages: missed / false alarms / BA |
-|---|---|---|
-| DeepSpeak | 24 / 173 / **0.886** | 17 / 192 / 0.878 |
-| FakeAVCeleb | 39 / 25 / 0.713 | **16** / 25 / **0.735** |
-| Total | 63 / 198 / 0.869 | **33** / 217 / 0.868 |
-
-- **On FakeAVCeleb, anti-spoofing more than halves the missed fakes (39 → 16) and adds no false alarms.** It catches 10 RVFA clips (real face, cloned voice, which the face detectors cannot see), 9 lip-sync + TTS clips and 4 face-swap + lip-sync + TTS clips.
-- **On DeepSpeak it costs more than it gains.** It catches 7 more fakes, 4 of them avatar + TTS, but it adds 19 false alarms (P = 0.54–0.97). 18 of these are short read sentences, spread over 11 identities, with clusters on 489 (4), 227 (3), 334, 342 and 379 (2 each).
-- Overall the two cancel out in balanced accuracy (0.869 vs 0.868). The 4-stage architecture misses half as many fakes and raises 19 more false alarms. What it buys is protection against cloned voices on a real face, which the 3-stage architecture misses by design.
-
-### 1.4 How the cascade filters the videos
+### 1.3 How the cascade filters the videos
 
 The table is cumulative, in cascade order:
 
@@ -159,7 +145,7 @@ This projection uses the median per video measured in the earlier full-manifest 
 
 - **The cascade saves about 45% of the compute**, because only 45% of DeepSpeak and 16% of FakeAVCeleb test videos reach MOTIF.
 - MOTIF is still 85% of the cost. It is about 150× slower than either audio stage and about 8× slower than CUPID.
-- The earlier 3-stage run computed MOTIF for real on 2,009 videos (1,038 tests, 971 references) and needed **4.1 h for MOTIF alone**. This matches the projection.
+- An earlier full-manifest run computed MOTIF for real on 2,009 videos (1,038 tests, 971 references) and needed **4.1 h for MOTIF alone**. This matches the projection.
 - Adding anti-spoofing costs 1 min and removes 165 videos from the expensive stages. Running it as the second stage therefore pays for itself.
 
 ## 4. Summary

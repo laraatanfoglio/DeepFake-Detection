@@ -1,2 +1,0 @@
-dataset,stages,cascade,not_scored,missed_fakes,false_alarms,BA,share_reaching_sv,share_reaching_antispoof,share_reaching_cupid,share_reaching_motif
-DeepSpeak,sv -> antispoof -> cupid -> motif,True,0,0/199,43/152,0.8585526315789473,1.0,0.8062678062678063,0.7578347578347578,0.39886039886039887

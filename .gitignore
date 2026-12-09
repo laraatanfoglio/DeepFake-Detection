@@ -11,3 +11,7 @@ __pycache__/
 *.wav
 *.zip
 *.tar.gz
+
+# local data of the MOTIF failure analysis (videos and feature cache, not versioned)
+results/motif_failure/cache_motif/
+results/motif_failure/videos/

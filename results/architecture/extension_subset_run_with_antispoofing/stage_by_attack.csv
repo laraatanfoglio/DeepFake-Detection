@@ -1,7 +1,0 @@
-dataset,attack,antispoof,cupid,genuine,motif,sv
-DeepSpeak,avatar,1,58,0,14,6
-DeepSpeak,avatar+tts,5,13,0,2,5
-DeepSpeak,faceswap,0,3,0,0,34
-DeepSpeak,lipsync,0,14,0,3,1
-DeepSpeak,lipsync+tts,7,19,0,7,7
-DeepSpeak,real,4,19,109,5,15

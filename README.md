@@ -1,139 +1,115 @@
 # DeepFake Detection in VideoConference
 
-**Area:** T1, Multimedia Forensics (deepfake detection, AI-generated media identification)  
-**Starting point assigned:** Affatato, Mandelli, Cannas, Bestagini, Tubaro, *CUPID*, arXiv 2026 (submitted to IEEE)
+**Course:** Trends and Applications of Computer Vision, University of Trento (A.Y. 2026/27)
+**Team:** Marco Massa, Gianluca Rota, Lara Tanfoglio
+**Area:** T1, Multimedia Forensics
+**Starting point:** Affatato et al., *CUPID: Reconstructing UV Texture Maps for Interpretable Person-of-Interest Deepfake Detection*, arXiv 2026
 
 ---
 
-## 1. Context & Theoretical Background
+## 1. Goal
 
-Deepfakes targeting a specific individual (a *Person-of-Interest*, **POI**: politician, executive, public figure) enable impersonation, disinformation, and real-time fraud during live videoconferences. Because a POI is typically well documented, forensic detectors can leverage genuine reference footage of that person rather than relying solely on generic artifact classifiers trained on known manipulation generators.
+CUPID detects manipulations of the **visual identity** of a Person-of-Interest (POI) by comparing the appearance of the face with a few genuine reference videos of the same person. This project extends it towards **videoconferencing**:
 
-Two main paradigms exist for POI-based deepfake detection:
-1. **POI-Specific Training:** A dedicated model is trained from scratch or fine-tuned per individual. This requires large amounts of target footage and does not scale to new identities at inference time.
-2. **General Identity Representation + Reference Set (Zero-Shot Enrollment):** A single encoder is trained on pristine videos of many subjects to learn soft-biometric identity representations. At inference, a POI is enrolled using only a few genuine reference videos, and test queries are scored via embedding similarity against the reference set. **CUPID** and **MOTIF** belong to this family, alongside *ID-Reveal* and *POI-Forensics*.
+1. **Temporal cues:** add **MOTIF**, which models face and lip motion over time.
+2. **Audio:** add two **WavLM-Base+** branches, speaker verification (is this the POI's voice?) and anti-spoofing (is this voice synthetic?).
+3. **Evaluation on two audio-visual datasets:** FakeAVCeleb (references from VoxCeleb2) and DeepSpeak v2.
+4. **Real calls:** evaluate the architecture on clips transmitted through Google Meet, Microsoft Teams and Zoom, and on offline H.264 compression.
 
-### Project Objectives & Gaps Addressed
-Starting from **CUPID** as baseline, this project addresses four key limitations in real-world videoconferencing forensics:
-1. **Temporal Modeling (Gap 1):** Extend single-frame spatial analysis (**CUPID**) with spatio-temporal modeling of facial expression and lip motion (**MOTIF**).
-2. **Audio-Visual Multimodality (Gap 2):** Integrate a speech anti-spoofing branch (**WavLM-Base+**) to detect synthetic/cloned voices (TTS/VC) that bypass visual-only detectors.
-3. **Cross-Dataset Generalization & Beyond-POI Evaluation (Gap 3):** Benchmark consistently across two distinct multimodal datasets (**FakeAVCeleb** + **VoxCeleb2** enrollment, and **DeepSpeak v2**) under both **POI-level** and **Dataset-level** protocols.
-4. **Videoconferencing Stream Degradation (Gap 4):** Evaluate robustness under real-time communication (**RTC / WebRTC**) compression pipelines (**H.264**, **VP8**, and **Opus**).
+CUPID and MOTIF are the official `polimi-ispl` implementations, used for inference only with frozen encoders.
 
 ---
 
-## 2. Proposed Multimodal Deepfake Detection Architecture
+## 2. Final architecture: a cascade
+
+The initial proposal was a weighted late fusion of z-scores. On a first test it was worse than MOTIF alone (lower AUC, incompatible z scales), so it was replaced by a **cascade with an OR rule**: the branches run from the cheapest to the most expensive, and a clip is fake as soon as one branch flags it.
 
 ```mermaid
 flowchart TD
-    RTC["Received RTC Stream (WebRTC: H.264 / VP8 + Opus)"] --> VID["VIDEO"]
-    RTC --> AUD["AUDIO"]
-
-    VID --> VF["Video Frames"]
-    VF --> 3DMM["Shared 3DMM Preprocessing"]
-
-    3DMM --> CUPID["CUPID<br/>(UV Texture Maps)"]
-    3DMM --> MOTIF_M["MOTIF — Mouth Branch<br/>(3D Lip Vertices)"]
-    3DMM --> MOTIF_E["MOTIF — Expression Branch<br/>(3DMM Coefficients)"]
-
-    CUPID --> S_CUPID["Appearance Score (S_CUPID)"]
-    MOTIF_M --> S_MOUTH["Lip Motion Score (S_mouth)"]
-    MOTIF_E --> S_EXP["Expression Dynamics Score (S_expression)"]
-
-    AUD --> AS["Audio Signal (16 kHz Mono)"]
-    AS --> WAVLM["WavLM Base+<br/>(Pretrained Speech Encoder)"]
-    WAVLM --> CLS["Weighted Layer Sum + ASP + Classifier"]
-    CLS --> S_AUD["Audio Authenticity Score (S_audio)"]
-
-    S_CUPID --> CAL["Score Calibration (Z-Score Standardization)"]
-    S_MOUTH --> CAL
-    S_EXP --> CAL
-    S_AUD --> CAL
-
-    CAL --> FUS["Weighted Late Fusion<br/>S = w1·S_CUPID + w2·S_mouth + w3·S_expression + w4·S_audio"]
-    FUS --> DEC["Authenticity Decision: REAL / FAKE"]
+    Q["Clip to evaluate"] --> SV["WavLM-Base+ SV<br/>speaker verification, z < -3"]
+    SV -- alert --> F1["FAKE"]
+    SV -- no alert --> AS["WavLM-Base+ with LoRA<br/>anti-spoofing, P >= 0.539"]
+    AS -- alert --> F2["FAKE"]
+    AS -- no alert --> CU["CUPID<br/>facial appearance, z < -3"]
+    CU -- alert --> F3["FAKE"]
+    CU -- no alert --> MO["MOTIF<br/>face and lip motion, z <= -1.59 DS / -0.22 FAV"]
+    MO -- alert --> F4["FAKE"]
+    MO -- no alert --> R["GENUINE"]
 ```
 
-### Architectural Components & Theory
-
-1. **Received RTC Stream Ingestion:**
-   Incoming videoconference streams are demultiplexed into raw RGB video frames and 16 kHz mono PCM audio waveforms, accounting for lossy real-time codec artifacts (blockiness, quantization noise, and bandwidth-limited speech).
-2. **Shared 3D Morphable Model (3DMM) Preprocessing:**
-   A parametric 3DMM is fitted to each detected face to disentangle **3D facial geometry**, **head pose**, **expression coefficients**, and **canonical skin appearance**. This canonicalization removes pose nuisance factors and provides aligned representations for both static appearance and dynamic motion branches.
-3. **Visual Appearance Branch — CUPID ($S_{\text{CUPID}}$):**
-   * *Theory:* Each frame is unwrapped into a **2D UV texture map**, where every anatomical landmark (eyes, nose, skin pores, mouth contour) occupies fixed spatial coordinates regardless of pose or expression. A **Masked Autoencoder (ViT)** trained exclusively on pristine UV maps (VoxCeleb2) with reconstruction, perceptual, and multi-layer identity-contrastive losses extracts soft-biometric embeddings.
-   * *Scoring:* A test video ($10$ uniform frames) is compared against $10$ enrolled reference videos ($10$ frames each) via maximum cosine similarity (`fake_score = -score_S`).
-4. **Visual Spatio-Temporal Branches — MOTIF ($S_{\text{mouth}}, S_{\text{expression}}$):**
-   * *Theory:* Single-frame detectors miss temporal inconsistencies such as unnatural micro-expressions, identity drift across frames, or audio-visual lip-sync anomalies. **MOTIF** models temporal sequences ($90$ frames $\approx 3.6\text{s}$ at $25\text{ fps}$) across two specialized branches:
-     * **Mouth Branch ($S_{\text{mouth}}$):** Tracks **3D lip vertices** over time to capture fine-grained articulation and co-articulation dynamics.
-     * **Expression / Global Branch ($S_{\text{expression}}$):** Models **3DMM expression and global facial coefficients** across temporal windows ($L=75$) to detect holistic facial motion anomalies.
-5. **Audio Anti-Spoofing Branch — WavLM-Base+ ($S_{\text{audio}}$):**
-   * *Theory:* Synthetic speech and voice conversion leave subtle spectral and phase artifacts across different acoustic abstraction levels. We use a frozen `microsoft/wavlm-base-plus` self-supervised speech encoder ($13$ hidden states: initial feature projection + $12$ transformer layers), followed by a learnable **Weighted Layer Sum**, **Attentive Statistics Pooling (ASP)** (computing attention-weighted temporal mean and standard deviation, yielding a $1536$-D utterance vector), and a regularized linear anti-spoofing head.
-6. **Score Calibration & Weighted Late Fusion ($S$):**
-   * *Theory:* Because visual cosine distances and raw audio logits operate on incompatible numerical scales, each branch score $S_k$ is standardized via **Z-score calibration** ($\tilde{S}_k = \frac{S_k - \mu_k}{\sigma_k}$) fitted strictly on enrollment/training subjects to prevent test-set leakage. Calibrated scores are combined linearly:
-     $$S_{\text{multimodal}} = w_1 \tilde{S}_{\text{CUPID}} + w_2 \tilde{S}_{\text{mouth}} + w_3 \tilde{S}_{\text{expression}} + w_4 \tilde{S}_{\text{audio}}$$
-     producing the final **REAL / FAKE** authenticity decision.
+- **Per-person calibration:** SV, CUPID and MOTIF scores are standardised against the POI's own references (leave-one-out over the 10 references), so `z` measures how far a query is from the typical similarity among that person's genuine videos.
+- **Thresholds:** SV and CUPID at z < −3 (deliberately strict, to limit false alarms in an OR rule); anti-spoofing at its EER on external validation data; MOTIF at its EER on the pilot subset. No threshold was optimised: calibrating them on separate data is the main open point.
+- **Cost:** about 0.03 s per clip for each audio branch, 0.7 s for CUPID and 5 s for MOTIF (T4 GPU). The decision does not depend on the order; the order only reduces the cost.
 
 ---
 
-## 3. Repository Structure
+## 3. Main results
+
+| Evaluation | Data | Result |
+|---|---|---|
+| Pilot subset | 520 queries, 27 POIs | BA **90.5%** (CUPID alone: 72.4%) |
+| Full manifest | 2,499 queries, 104 POIs | BA **86.8%**, 33 / 1,607 fakes missed |
+| Full manifest, held out | 1,979 queries not used for any threshold | BA **86.4%** |
+| Real calls, original references | 104 clips × Meet / Teams / Zoom | BA 53–57% (genuine clips flagged) |
+| Real calls, references sent through Meet | Meet / Teams | BA **81.5% / 80.0%** |
+| Offline H.264 on the pilot | CRF 23 / CRF 40 | BA 80.1% / 56.9% |
+
+The cascade misses very few fakes; its weak point is false alarms, which depend on the references (spread, session, spontaneous speech) and on the untuned thresholds. After a call the visual branches flag genuine clips because of the quality mismatch with clean references; references recorded through a call recover most of the accuracy.
+
+---
+
+## 4. Repository structure
 
 ```text
 DeepFake-Detection/
-├── assets/
-│   └── architecture.png                      # Proposed multimodal framework diagram
-├── CUPID_project/
-│   ├── CUPID/                                # Official CUPID 3DMM + UV-ViT implementation
-│   ├── demo/                                 # Single-POI demo scripts & visualizations
-│   └── eval_results/                         # Stored CUPID evaluation outputs
-├── MOTIF_project/
-│   ├── MOTIF/                                # Spatio-temporal 3DMM Global & Mouth branches
-│   └── eval_results/                         # Stored MOTIF evaluation outputs
-├── results/                                  # Cross-dataset benchmark CSVs & summaries
-├── DeepFake_Detection_VideoConference.ipynb  # End-to-end Google Colab pipeline
+├── kaggle/                        # Kaggle notebooks (T4)
+│   ├── full_architecture.ipynb    #   final cascade (pilot, full manifest, RTC, compression)
+│   ├── motif_failure_analysis.ipynb, cupid_full_run.ipynb, cupid_check_poi.ipynb
+│   ├── speaker_verification.ipynb, wavlm_train_external.ipynb, wavlm_eval_subset.ipynb
+│   └── demo_cupid_motif_kaggle.ipynb   # first CUPID + MOTIF demo
+├── colab/                         # Colab versions (same code as kaggle/, Drive resume)
+│   ├── full_architecture_colab.ipynb
+│   ├── compress_subset_local.py   #   offline H.264 encoding of the pilot subset
+│   └── download_datasets_colab.ipynb, motif_failure_analysis_colab.ipynb, wavlm_eval_subset_colab.ipynb
+├── shared_subset/                 # the 520-query pilot subset shared by all branches
+├── rtc/                           # tools to record and cut the real-call corpus (Meet, Teams, Zoom)
+├── results/
+│   ├── architecture/              # one folder per cascade run (results.csv, summary.csv, timings, ...)
+│   └── motif_failure/             # single-branch results: MOTIF, CUPID, SV, anti-spoofing
+├── report/                        # analysis reports (Markdown) for every experiment
+├── deepfake_detection_in_videoconference*.ipynb   # initial end-to-end prototype (weighted fusion)
 └── README.md
 ```
 
----
+### Reports
 
-## 4. End-to-End Implementation Pipeline
-
-### Step 1: Environment Setup & Module Registration
-- Clones `laraatanfoglio/DeepFake-Detection` alongside upstream dependencies (`polimi-ispl/CUPID`, `MOTIF`, `NVlabs/nvdiffrast`, `ffmpeg`, `PyAV`, `timm`, `kornia`, `transformers`).
-- Registers both `cupid` and `motif` packages in `sys.path` for unified execution without external Google Drive dependencies.
-
-### Step 2: Dataset Acquisition & Preprocessing (Hugging Face)
-- **FakeAVCeleb v1.2:** Audio-visual deepfake benchmark covering real and manipulated combinations (`RealVideo-RealAudio`, `FakeVideo-RealAudio`, `RealVideo-FakeAudio`, `FakeVideo-FakeAudio`).
-- **VoxCeleb2 (`blueskyheaven/voxceleb2-mp4-binary`):** Streamed and filtered by matching speaker IDs (`idXXXXX`) to provide pristine, out-of-dataset enrollment videos ($25$ videos/speaker) for FakeAVCeleb POIs.
-- **DeepSpeak v2 (`faridlab/deepspeak_v2`):** Downloaded via shard filtering (`annotations-real.csv`, `annotations-fake.csv`) to pair manipulated target identities with their genuine reference recordings.
-
-### Step 3: Standardized Evaluation Manifests (`JSON`)
-- Builds `fakeavceleb_paper.json` and `deepspeak_paper.json` enforcing strict reference-query disjointness: every query sample (`label=0` Real, `label=1` Fake) is paired with `10` pristine enrollment videos (`refs`) of the target identity.
-
-### Step 4: Visual Baseline Inference (`CUPID`)
-- Extracts reference UV-ViT embeddings once per POI (`pipe.extract_reference_set`) and computes frame-level similarity scores across all test queries.
-- Evaluates performance under two protocols:
-  - **POI-level:** Metrics (AUC, Balanced Accuracy, Accuracy) computed per identity and averaged across all POIs.
-  - **Dataset-level:** Metrics computed globally across all samples using a single operating threshold.
-
-### Step 5: Spatio-Temporal Visual Inference (`MOTIF`)
-- Accelerates frame decoding and resizing (`TARGET_MAX_WIDTH = 640`, up to `90` frames) directly inside `PyAV` (`libswscale`) and caches extracted Global and Mouth embeddings locally in `.npz` format (`MD5`-keyed) to avoid redundant 3DMM extraction.
-- Enrolls each POI via `MotifReferenceSet.enroll` and outputs calibrated `S_mouth`, `S_expression`, and fused visual scores.
-
-### Step 6: Audio Anti-Spoofing & 4-Branch Late Fusion (`WavLM-Base+`)
-- Extracts 16 kHz mono audio waveforms via `ffmpeg` (`MAX_AUDIO_SECONDS = 6`).
-- Enforces a **POI-disjoint split** (`60%` subjects for training the WavLM classification head and fitting Z-score calibration statistics; `40%` unseen subjects for testing).
-- Trains the `WavLMAntiSpoofing` head with `AdamW`, mixed-precision (`fp16`), and class-imbalance-aware `BCEWithLogitsLoss`, then fuses all four calibrated branches ($S_{\text{CUPID}}, S_{\text{mouth}}, S_{\text{expression}}, S_{\text{audio}}$) into a unified multimodal prediction.
-
-### Step 7: Cross-Dataset Benchmark & Ablation Summary
-- Aggregates all single-branch, visual-only 3-branch ablation, and full 4-branch multimodal results into unified CSV tables (`final_4branch_benchmark.csv`) across both **FakeAVCeleb** and **DeepSpeak v2**.
+| Report | Content |
+|---|---|
+| [`failure_analysis_motif.md`](report/failure_analysis_motif.md) | where and why MOTIF fails on the pilot subset |
+| [`cascade_motif_fallback.md`](report/cascade_motif_fallback.md) | why the z-score fusion was dropped for a cascade |
+| [`wavlm_sv_analysis.md`](report/wavlm_sv_analysis.md) | anti-spoofing trained on external data, speaker verification |
+| [`full_architecture_subset.md`](report/full_architecture_subset.md) | the four-branch cascade on the pilot subset |
+| [`full_architecture_manifest.md`](report/full_architecture_manifest.md) | the cascade on the full manifest (2,499 queries) |
+| [`full_architecture_subset_compression.md`](report/full_architecture_subset_compression.md) | the pilot under offline H.264 compression |
+| [`architecture_rtc.md`](report/architecture_rtc.md) | real calls on Meet, Teams and Zoom, references through Meet |
 
 ---
 
-## 5. References
+## 5. Reproducing the results
 
-- **CUPID:** Affatato et al., *CUPID: Contrastive UV-based Person-of-Interest Deepfake Detection*, arXiv 2026 (submitted to IEEE).
-- **MOTIF:** Spatio-temporal 3DMM facial & lip motion modeling for POI deepfake detection.
-- **WavLM:** Chen et al., *WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing*, IEEE JSTSP 2022.
-- **FakeAVCeleb:** Khalid et al., *FakeAVCeleb: A Novel Audio-Video Multimodal Deepfake Dataset*, NeurIPS Datasets & Benchmarks 2021.
-- **DeepSpeak v2:** Farid Lab, *DeepSpeak v2 Dataset*, Hugging Face (`faridlab/deepspeak_v2`).
+1. **Data:** DeepSpeak v2 and FakeAVCeleb (with VoxCeleb2 references) from Hugging Face, with `colab/download_datasets_colab.ipynb` or `shared_subset/download_motif_subset.ipynb` for the pilot subset.
+2. **Anti-spoofing weights:** `kaggle/wavlm_train_external.ipynb` trains the LoRA detector once on ASVspoof 5 + In-the-Wild and fixes its threshold on validation data.
+3. **Cascade:** `kaggle/full_architecture.ipynb` (or `colab/full_architecture_colab.ipynb`). The first cell selects the manifest (pilot, full manifest, RTC) and the stages; the notebook writes the files found in `results/architecture/`.
+4. **Real calls:** `rtc/README.md` describes how the call corpus was recorded and cut.
+
+---
+
+## 6. References
+
+- G. Affatato et al., *CUPID: Reconstructing UV Texture Maps for Interpretable Person-of-Interest Deepfake Detection*, arXiv 2026.
+- G. Affatato, S. Mandelli, P. Bestagini, S. Tubaro, *MOTIF: Person-of-Interest Deepfake Detection Beyond 3DMM Coefficients*, arXiv 2026.
+- S. Chen et al., *WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing*, IEEE JSTSP 2022.
+- E. J. Hu et al., *LoRA: Low-Rank Adaptation of Large Language Models*, ICLR 2022.
+- H. Khalid et al., *FakeAVCeleb: A Novel Audio-Video Multimodal Deepfake Dataset*, NeurIPS Datasets and Benchmarks 2021.
+- S. Barrington, M. Boháček, H. Farid, *The DeepSpeak Dataset*, arXiv 2024.
+- J. Xue et al., *RTCFake: Speech Deepfake Detection in Real-Time Communication*, Findings of ACL 2026.

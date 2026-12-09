@@ -1,2 +1,0 @@
-last POI group done: 3/3
-elapsed: 0.99 h
