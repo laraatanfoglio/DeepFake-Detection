@@ -1,0 +1,2 @@
+last POI group done: 11/11
+elapsed: 1.47 h
