@@ -1,0 +1,25 @@
+tile,poi,role,attack,label_video,label_audio,note
+marco,marco,test,real,real,real,T1
+lara,lara,test,real,real,real,T1
+gianluca,gianluca,test,real,real,real,T1
+marco,marco,test,real,real,real,T3
+lara,lara,test,real,real,real,T3
+gianluca,gianluca,test,real,real,real,T3
+marco,marco,test,real,real,real,libero: film o serie recente
+lara,lara,test,real,real,real,libero: film o serie recente
+gianluca,gianluca,test,real,real,real,libero: film o serie recente
+marco,marco,test,real,real,real,libero: cosa pensi del corso
+lara,lara,test,real,real,real,libero: cosa pensi del corso
+gianluca,gianluca,test,real,real,real,libero: cosa pensi del corso
+marco,gianluca,test,faceswap,fake,real,play fake_gianluca_faceswap.mp4
+lara,marco,test,faceswap,fake,real,play fake_marco_faceswap.mp4
+gianluca,lara,test,faceswap,fake,real,play fake_lara_faceswap.mp4
+marco,gianluca,test,faceswap_clone,fake,fake,play fake_gianluca_faceswap_clone.mp4
+lara,marco,test,faceswap_clone,fake,fake,play fake_marco_faceswap_clone.mp4
+gianluca,lara,test,faceswap_clone,fake,fake,play fake_lara_faceswap_clone.mp4
+marco,gianluca,test,lipsync,fake,fake,play fake_gianluca_lipsync.mp4
+lara,marco,test,lipsync,fake,fake,play fake_marco_lipsync.mp4
+gianluca,lara,test,lipsync,fake,fake,play fake_lara_lipsync.mp4
+marco,gianluca,test,voice_clone,real,fake,play fake_gianluca_voice_clone.mp4
+lara,marco,test,voice_clone,real,fake,play fake_marco_voice_clone.mp4
+gianluca,lara,test,voice_clone,real,fake,play fake_lara_voice_clone.mp4

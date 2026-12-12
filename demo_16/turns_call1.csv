@@ -1,0 +1,31 @@
+tile,poi,role,attack,label_video,label_audio,note
+marco,marco,reference,real,real,real,R1
+lara,lara,reference,real,real,real,R1
+gianluca,gianluca,reference,real,real,real,R1
+marco,marco,reference,real,real,real,R2
+lara,lara,reference,real,real,real,R2
+gianluca,gianluca,reference,real,real,real,R2
+marco,marco,reference,real,real,real,R3
+lara,lara,reference,real,real,real,R3
+gianluca,gianluca,reference,real,real,real,R3
+marco,marco,reference,real,real,real,R4
+lara,lara,reference,real,real,real,R4
+gianluca,gianluca,reference,real,real,real,R4
+marco,marco,reference,real,real,real,R5
+lara,lara,reference,real,real,real,R5
+gianluca,gianluca,reference,real,real,real,R5
+marco,marco,reference,real,real,real,libero: cosa hai fatto ieri
+lara,lara,reference,real,real,real,libero: cosa hai fatto ieri
+gianluca,gianluca,reference,real,real,real,libero: cosa hai fatto ieri
+marco,marco,reference,real,real,real,libero: piatto preferito
+lara,lara,reference,real,real,real,libero: piatto preferito
+gianluca,gianluca,reference,real,real,real,libero: piatto preferito
+marco,marco,reference,real,real,real,libero: un viaggio
+lara,lara,reference,real,real,real,libero: un viaggio
+gianluca,gianluca,reference,real,real,real,libero: un viaggio
+marco,marco,reference,real,real,real,libero: vacanze di Natale
+lara,lara,reference,real,real,real,libero: vacanze di Natale
+gianluca,gianluca,reference,real,real,real,libero: vacanze di Natale
+marco,marco,reference,real,real,real,libero: la stanza
+lara,lara,reference,real,real,real,libero: la stanza
+gianluca,gianluca,reference,real,real,real,libero: la stanza
